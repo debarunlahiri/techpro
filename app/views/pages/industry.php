@@ -6,6 +6,7 @@
 ?>
 <?php $indImg = ['real-estate' => 106399, 'healthcare-administration' => 305568, 'education' => 3769021];
 $heroImg = $indImg[$slug] ?? 5716001; ?>
+<?php $ogImage = px($heroImg, 1200, 630); $ogAlt = $ind['name']; ?>
 <section class="page-hero" style="<?= hero_style($heroImg) ?>">
     <div class="mx-auto max-w-7xl px-4 sm:px-6"><?php breadcrumbs($crumbs); ?>
         <p class="glass mt-6 inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-wider !text-white"><i class="<?= e($ind['icon']) ?>" aria-hidden="true"></i><?= e($ind['name']) ?></p>

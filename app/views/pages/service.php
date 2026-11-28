@@ -6,6 +6,7 @@ $ctaPath = $svc['cta'] === 'Book a Demo' || $svc['cta'] === 'Request a Consultat
 $demoLinks = ['chatbot' => ['Try the sample chatbot', 'demos/chatbot/'], 'simulator' => ['See the workflow simulator', 'demos/workflow-simulator/'], 'assessment' => ['Take the AI Business Assessment', 'demos/ai-business-assessment/']];
 ?>
 <?php $svcImg = ['ai-chatbot-development' => 8386440, 'whatsapp-ai-automation' => 267350, 'ai-voice-agents' => 3861969, 'ai-website-development' => 546819, 'business-process-automation' => 3183150, 'ai-crm-automation' => 7567443, 'document-ai' => 4065876, 'custom-ai-agent-development' => 8439093, 'ai-integration-api-development' => 1181675]; ?>
+<?php $ogImage = px($svcImg[$svc['slug']] ?? 3861958, 1200, 630); $ogAlt = $svc['name']; ?>
 <section class="page-hero" style="<?= hero_style($svcImg[$svc['slug']] ?? 3861958) ?>">
     <div class="mx-auto max-w-7xl px-4 sm:px-6">
         <?php breadcrumbs($crumbs); ?>

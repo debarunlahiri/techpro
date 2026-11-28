@@ -55,7 +55,7 @@ function page(string $view, array $data): void
 /* ----------------------------------------------------- public pages */
 route('GET', '/', fn() => page('home', [
     'title' => 'AI Chatbots, WhatsApp Automation & Business Workflows | ' . site()['name'],
-    'desc' => 'Transform your business with AI-powered solutions: chatbots, WhatsApp automation, voice agents, AI websites and workflow automation, built with human oversight.',
+    'desc' => 'AI chatbots, WhatsApp automation, voice agents and AI websites for Indian businesses - with human review built in. Book a free consultation.',
     'jsonld' => [[
         '@context' => 'https://schema.org',
         '@type' => 'Organization',

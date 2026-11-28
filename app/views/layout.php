@@ -27,11 +27,31 @@ $nav = [['Solutions', 'ai-solutions/'], ['Industries', 'industries/'], ['Demos',
     <link rel="canonical" href="<?= e($canonical) ?>">
     <?php if (!empty($robots)): ?>
         <meta name="robots" content="<?= e($robots) ?>"><?php endif; ?>
-    <meta property="og:title" content="<?= e($title) ?>">
-    <meta property="og:description" content="<?= e($desc) ?>">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="<?= e($canonical) ?>">
-    <meta name="csrf" content="<?= e(csrf_token()) ?>">
+    <?php
+$ogImage = $ogImage ?? abs_url('assets/og-image.jpg');
+$ogAlt = $ogAlt ?? ($s['name'] . ' - ' . $s['tagline']);
+$ogLocale = current_lang() === 'hi' ? 'hi_IN' : 'en_IN';
+?>
+<meta property="og:site_name" content="<?= e($s['name']) ?>">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="<?= e($ogLocale) ?>">
+<meta property="og:title" content="<?= e($title) ?>">
+<meta property="og:description" content="<?= e($desc) ?>">
+<meta property="og:url" content="<?= e($canonical) ?>">
+<meta property="og:image" content="<?= e($ogImage) ?>">
+<meta property="og:image:secure_url" content="<?= e($ogImage) ?>">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="<?= e($ogAlt) ?>">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="<?= e($title) ?>">
+<meta name="twitter:description" content="<?= e($desc) ?>">
+<meta name="twitter:image" content="<?= e($ogImage) ?>">
+<meta name="theme-color" content="#1a3dba">
+<meta name="author" content="<?= e($s['name']) ?>">
+<link rel="icon" href="<?= e(asset('favicon.ico')) ?>" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="<?= e(asset('icon-192.png')) ?>">
+<link rel="apple-touch-icon" href="<?= e(asset('apple-touch-icon.png')) ?>">
+<meta name="csrf" content="<?= e(csrf_token()) ?>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
