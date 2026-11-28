@@ -199,17 +199,22 @@ foreach (['contact' => 'contact', 'brief' => 'custom-solution-brief', 'demo' => 
     });
     route('POST', '/' . $path, function () use ($type) {
         $defs = form_defs($type);
+        $ajax = ($_SERVER['HTTP_X_REQUESTED_WITH'] ?? '') === 'XMLHttpRequest';
         // spam defences: honeypot, time trap, rate limit
         if (!empty($_POST['website_url']) || !form_stamp_ok((string)($_POST['_stamp'] ?? ''))) {
             usleep(300000);
+            if ($ajax) json_out(['ok' => true, 'type' => $type, 'title' => $defs['title']]); // neutral reply for bots
             redirect('thank-you'); // silently drop bots; humans re-submitting after <3s see thanks, so keep message neutral
         }
         if (!rate_limit('form:' . ip_hash(), 5, 3600)) {
-            show_form($type, $_POST, ['_form' => 'Too many submissions from your network. Please try again later.'], 429);
+            $e = ['_form' => 'Too many submissions from your network. Please try again later.'];
+            if ($ajax) json_out(['ok' => false, 'errors' => $e], 429);
+            show_form($type, $_POST, $e, 429);
             return;
         }
         [$err, $clean] = validate_form($defs, $_POST);
         if ($err) {
+            if ($ajax) json_out(['ok' => false, 'errors' => $err], 422);
             show_form($type, $_POST, $err, 422);
             return;
         }
@@ -217,6 +222,10 @@ foreach (['contact' => 'contact', 'brief' => 'custom-solution-brief', 'demo' => 
         record_event($defs['event'], ['form' => $type, 'repeat' => $repeat]);
         if ($type === 'demo') record_event('form_submit', ['form' => $type]);
         $_SESSION['thanks'] = $type;
+        if ($ajax) {
+            json_out(['ok' => true, 'type' => $type, 'title' => $defs['title'], 'name' => (string)($clean['name'] ?? ''), 'email' => (string)($clean['email'] ?? ''),
+                'slot_date' => (string)($clean['slot_date'] ?? ''), 'slot_window' => (string)($clean['slot_window'] ?? '')]);
+        }
         redirect('thank-you');
     });
 }

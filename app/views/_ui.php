@@ -49,42 +49,38 @@ function faq_list(array $faqs): void
 function field_html(array $f, string $val, ?string $err): void
 {
     $id = 'f_' . $f['name'];
-    $icons = [
-        'name' => 'fa-regular fa-user',
-        'business' => 'fa-regular fa-building',
-        'email' => 'fa-regular fa-envelope',
-        'phone' => 'fa-solid fa-phone',
-        'service' => 'fa-solid fa-layer-group',
-        'industry' => 'fa-solid fa-city',
-        'topic' => 'fa-regular fa-comments',
-        'date' => 'fa-regular fa-calendar',
-        'time' => 'fa-regular fa-clock',
-        'timeline' => 'fa-solid fa-hourglass-half',
-        'budget' => 'fa-solid fa-indian-rupee-sign',
-        'message' => 'fa-regular fa-message',
-        'systems' => 'fa-solid fa-plug',
-        'volume' => 'fa-solid fa-chart-simple',
-        'process' => 'fa-solid fa-list-check',
-        'problem' => 'fa-solid fa-bullseye'
-    ];
-    $ic = $icons[$f['name']] ?? ($f['type'] === 'select' ? 'fa-solid fa-list' : ($f['type'] === 'textarea' ? 'fa-regular fa-message' : 'fa-solid fa-pen'));
-    $base = 'peer block w-full rounded-xl border-0 bg-slate-50 py-3 pl-11 pr-4 text-slate-900 ring-1 ring-inset transition placeholder:text-slate-400 focus:bg-white focus:ring-2 focus:ring-brand-600 ' . ($err ? 'ring-red-400 bg-red-50/40' : 'ring-slate-200 hover:ring-slate-300');
-    $req = $f['required'] ? ' required' : '';
+    $icons = ['name' => 'fa-regular fa-user', 'business' => 'fa-regular fa-building', 'email' => 'fa-regular fa-envelope', 'phone' => 'fa-solid fa-phone',
+        'service' => 'fa-solid fa-layer-group', 'industry' => 'fa-solid fa-city', 'slot_date' => 'fa-regular fa-calendar', 'slot_window' => 'fa-regular fa-clock',
+        'timeline' => 'fa-solid fa-hourglass-half', 'budget' => 'fa-solid fa-indian-rupee-sign', 'message' => 'fa-regular fa-message',
+        'systems' => 'fa-solid fa-plug', 'volume' => 'fa-solid fa-chart-simple', 'process' => 'fa-solid fa-list-check'];
+    $ic = $icons[$f['name']] ?? ['select' => 'fa-solid fa-list', 'textarea' => 'fa-regular fa-message', 'date' => 'fa-regular fa-calendar', 'tel' => 'fa-solid fa-phone', 'email' => 'fa-regular fa-envelope'][$f['type']] ?? 'fa-solid fa-pen';
+    $isSel = $f['type'] === 'select';
+    $isDate = $f['type'] === 'date';
+    $base = 'peer block w-full rounded-xl border-0 bg-slate-50 py-3 pl-11 text-slate-900 ring-1 ring-inset transition placeholder:text-slate-400 focus:bg-white focus:ring-2 focus:ring-brand-600 '
+        . ($isSel ? 'appearance-none pr-11 cursor-pointer ' : 'pr-4 ') . ($isDate ? 'date-field ' : '') . ($err ? 'ring-red-400 bg-red-50/40' : 'ring-slate-200 hover:ring-slate-300');
     $top = $f['type'] === 'textarea' ? 'top-4' : 'top-1/2 -translate-y-1/2';
-    echo '<div' . ($f['type'] === 'textarea' ? ' class="sm:col-span-2"' : '') . '><label for="' . $id . '" class="block text-sm font-semibold text-slate-800">' . e($f['label']) . ($f['required'] ? ' <span class="text-red-600" aria-hidden="true">*</span>' : '') . '</label><div class="relative mt-1.5">';
+    $attrs = ' data-rule="' . e($f['type'] . ($f['required'] ? ':req' : '') . (!empty($f['min']) ? ':min' . (int)$f['min'] : '')) . '" data-name="' . e($f['name']) . '"'
+        . ' aria-describedby="e_' . e($f['name']) . '"' . ($err ? ' aria-invalid="true"' : '') . ($f['required'] ? ' required aria-required="true"' : '');
+    $auto = ['name' => 'name', 'business' => 'organization', 'email' => 'email', 'phone' => 'tel'][$f['name']] ?? '';
+    echo '<div' . ($f['type'] === 'textarea' ? ' class="sm:col-span-2"' : '') . ' data-field="' . e($f['name']) . '"><label for="' . $id . '" class="block text-sm font-semibold text-slate-800">' . e($f['label']) . ($f['required'] ? ' <span class="text-red-600" aria-hidden="true">*</span>' : '') . '</label><div class="relative mt-1.5">';
     echo '<span class="pointer-events-none absolute left-4 ' . $top . ' text-sm text-slate-400 transition peer-focus:text-brand-600"><i class="' . $ic . '" aria-hidden="true"></i></span>';
-    if ($f['type'] === 'textarea') echo '<textarea id="' . $id . '" name="' . e($f['name']) . '" rows="4" class="' . $base . '"' . $req . '>' . e($val) . '</textarea>';
-    elseif ($f['type'] === 'select') {
-        echo '<select id="' . $id . '" name="' . e($f['name']) . '" class="' . $base . '"' . $req . '>';
+    if ($f['type'] === 'textarea') echo '<textarea id="' . $id . '" name="' . e($f['name']) . '" rows="4" maxlength="2000" class="' . $base . '"' . $attrs . '>' . e($val) . '</textarea>';
+    elseif ($isSel) {
+        echo '<select id="' . $id . '" name="' . e($f['name']) . '" class="' . $base . '"' . $attrs . '>';
         foreach ($f['options'] as $k => $l) echo '<option value="' . e($k) . '"' . ((string)$k === $val ? ' selected' : '') . '>' . e($l) . '</option>';
-        echo '</select>';
+        echo '</select><span class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-xs text-slate-500"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></span>';
     } else {
-        $extra = $f['type'] === 'date' ? ' min="' . date('Y-m-d') . '"' : '';
-        echo '<input id="' . $id . '" type="' . e($f['type']) . '" name="' . e($f['name']) . '" value="' . e($val) . '" class="' . $base . '"' . $req . $extra . ($f['type'] === 'email' ? ' autocomplete="email"' : '') . '>';
+        $extra = $isDate ? ' min="' . date('Y-m-d') . '" max="' . date('Y-m-d', strtotime('+120 days')) . '"' : '';
+        if ($f['type'] === 'tel') $extra .= ' inputmode="tel" maxlength="20" placeholder="+91 98765 43210"';
+        if ($f['type'] === 'email') $extra .= ' inputmode="email" maxlength="120" placeholder="you@company.com"';
+        if ($f['type'] === 'text') $extra .= ' maxlength="120"';
+        if ($auto) $extra .= ' autocomplete="' . $auto . '"';
+        echo '<input id="' . $id . '" type="' . e($f['type']) . '" name="' . e($f['name']) . '" value="' . e($val) . '" class="' . $base . '"' . $attrs . $extra . '>';
+        if ($isDate) echo '<span class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-sm text-slate-500"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></span>';
     }
     echo '</div>';
     if (!empty($f['help'])) echo '<p class="mt-1.5 text-xs text-slate-500">' . e($f['help']) . '</p>';
-    if ($err) echo '<p class="mt-1.5 flex items-center gap-1.5 text-sm text-red-600" role="alert"><i class="fa-solid fa-circle-exclamation text-xs" aria-hidden="true"></i>' . e($err) . '</p>';
+    echo '<p id="e_' . e($f['name']) . '" class="field-err mt-1.5 flex items-center gap-1.5 text-sm text-red-600' . ($err ? '' : ' hidden') . '" role="alert">' . ($err ? '<i class="fa-solid fa-circle-exclamation text-xs" aria-hidden="true"></i>' . e($err) : '') . '</p>';
     echo '</div>';
 }
 

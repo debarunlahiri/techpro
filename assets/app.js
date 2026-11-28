@@ -202,6 +202,147 @@
     return n;
   }
 
+  /* ---- animated success dialog ---- */
+  function successDialog(form, d) {
+    var prev = document.activeElement, ov = el('div', 'dlg-ov'), dlg = el('div', 'dlg');
+    ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-labelledby', 'dlgTitle');
+    var cols = ['#3366ff', '#22c55e', '#f59e0b', '#ec4899', '#06b6d4', '#8b5cf6'];
+    for (var i = 0; i < 22; i++) {
+      var c = el('span', 'confetti'), ang = (i / 22) * Math.PI * 2, dist = 90 + Math.random() * 90;
+      c.style.background = cols[i % cols.length];
+      c.style.setProperty('--x', Math.round(Math.cos(ang) * dist) + 'px'); c.style.setProperty('--y', Math.round(Math.sin(ang) * dist - 30) + 'px'); c.style.setProperty('--r', Math.round(Math.random() * 540 - 270) + 'deg');
+      c.style.animationDelay = (0.7 + Math.random() * 0.15) + 's'; dlg.appendChild(c);
+    }
+    var tk = el('div', 'tick'); tk.innerHTML = '<svg viewBox="0 0 100 100" width="92" height="92" aria-hidden="true"><circle cx="50" cy="50" r="46"/><path d="M30 52 l14 14 l27 -30"/></svg>'; dlg.appendChild(tk);
+    var h = el('h2', 'pop mt-5 font-display text-2xl font-extrabold text-slate-900', T("Thank you - we've got it")); h.id = 'dlgTitle'; h.style.animationDelay = '.9s'; dlg.appendChild(h);
+    var who = d.name ? d.name.split(' ')[0] : '';
+    var p1 = el('p', 'pop mt-2 text-slate-600', (who ? who + ', ' : '') + (d.type === 'demo' ? T('your slot request is in. It is not booked until we confirm it.') : T('your message is in. A member of our team will reply within one business day.'))); p1.style.animationDelay = '1s'; dlg.appendChild(p1);
+    if (d.slot_date) {
+      var sel = form.querySelector('[name=slot_window]'), win = sel && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex].text : d.slot_window;
+      var pr = d.slot_date.split('-'), when = new Date(+pr[0], +pr[1] - 1, +pr[2]).toLocaleDateString(document.documentElement.lang === 'hi' ? 'hi-IN' : 'en-IN', { weekday: 'long', day: 'numeric', month: 'long' });
+      var card = el('div', 'pop mt-4 flex items-center gap-3 rounded-2xl bg-brand-50 p-4 text-left ring-1 ring-brand-100'); card.style.animationDelay = '1.1s';
+      card.innerHTML = '<span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-600 text-white"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i></span>';
+      var ct = el('div'); ct.appendChild(el('p', 'text-sm font-bold text-slate-900', when)); ct.appendChild(el('p', 'text-xs text-slate-600', win + ' IST')); card.appendChild(ct); dlg.appendChild(card);
+    }
+    if (d.email) {
+      var em = el('p', 'pop mt-4 flex items-center justify-center gap-2 text-sm text-slate-500'); em.style.animationDelay = '1.2s';
+      em.innerHTML = '<i class="fa-regular fa-envelope" aria-hidden="true"></i>'; em.appendChild(document.createTextNode(T('Confirmation sent to') + ' ' + d.email)); dlg.appendChild(em);
+    }
+    var row = el('div', 'pop mt-6 flex flex-col gap-3 sm:flex-row'); row.style.animationDelay = '1.3s';
+    var home = el('a', 'flex-1 rounded-full bg-brand-600 px-5 py-3 text-center text-sm font-bold text-white transition hover:bg-brand-700', T('Back to home')); home.href = base + '/';
+    var close = el('button', 'flex-1 rounded-full px-5 py-3 text-sm font-bold text-slate-700 ring-1 ring-slate-300 transition hover:bg-slate-50', T('Close')); close.type = 'button';
+    row.appendChild(close); row.appendChild(home); dlg.appendChild(row);
+    ov.appendChild(dlg); document.body.appendChild(ov); document.body.style.overflow = 'hidden';
+    requestAnimationFrame(function () { ov.classList.add('on'); }); close.focus({ preventScroll: true });
+    function done() { ov.classList.remove('on'); document.body.style.overflow = ''; document.removeEventListener('keydown', key); setTimeout(function () { ov.remove(); if (prev && prev.focus) prev.focus({ preventScroll: true }); }, 300); }
+    function key(e) { if (e.key === 'Escape') done(); else if (e.key === 'Tab') { var f = [close, home]; var i = f.indexOf(document.activeElement); e.preventDefault(); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } }
+    document.addEventListener('keydown', key); close.addEventListener('click', done); ov.addEventListener('click', function (e) { if (e.target === ov) done(); });
+    track('form_success_dialog', { form: d.type });
+  }
+
+  /* ---- form validation ---- */
+  $$('form[data-form]').forEach(function (form) {
+    var summary = null, busyBtn = form.querySelector('button:not([type=button])');
+    function msg(t) { return T(t); }
+    function ruleOf(el) { var r = (el.dataset.rule || '').split(':'); return { type: r[0], req: r.indexOf('req') > -1, min: +((r.filter(function (x) { return x.indexOf('min') === 0; })[0] || 'min0').slice(3)) }; }
+    function check(el) {
+      var v = (el.value || '').trim(), r = ruleOf(el), n = el.dataset.name;
+      if (!v) return r.req ? msg('This field is required.') : '';
+      if (r.type === 'email') {
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return msg('Enter a valid email address.');
+      }
+      if (r.type === 'tel') {
+        var d = v.replace(/\D/g, ''), plus = v.charAt(0) === '+';
+        if (!/^\+?[0-9 ()\-]{7,20}$/.test(v)) return msg('Enter a valid phone number.');
+        if (plus && d.slice(0, 2) !== '91') { if (d.length < 8 || d.length > 15) return msg('Enter a valid phone number.'); }
+        else { if (d.length === 12 && d.slice(0, 2) === '91') d = d.slice(2); if (d.length === 11 && d.charAt(0) === '0') d = d.slice(1); if (!/^[6-9][0-9]{9}$/.test(d)) return msg('Enter a valid phone number.'); }
+      }
+      if (n === 'name' || n === 'business') {
+        if (v.length < 2 || !/\p{L}/u.test(v)) return msg('Please enter a valid name.');
+        if (/https?:\/\/|www\./i.test(v)) return msg('Links are not allowed here.');
+      }
+      if (r.type === 'select' && el.selectedIndex >= 0 && el.options[el.selectedIndex].value === '' && r.req) return msg('Please choose a valid option.');
+      if (r.min && v.length < r.min) return msg('Please add a little more detail.');
+      if (r.type === 'textarea' && (v.match(/https?:\/\/|www\./gi) || []).length > 2) return msg('Please remove extra links - we cannot accept messages with many links.');
+      if (r.type === 'date') {
+        var p = v.split('-'), d0 = new Date(+p[0], +p[1] - 1, +p[2]), today = new Date(); today.setHours(0, 0, 0, 0);
+        if (isNaN(d0) || d0.getDate() !== +p[2]) return msg('Enter a valid date.');
+        if (d0 < today) return msg('Choose today or a future date.');
+        if (d0 > new Date(today.getTime() + 120 * 864e5)) return msg('Choose a date within the next 4 months.');
+        if (d0.getDay() === 0) return msg('We are closed on Sundays - please pick Monday to Saturday.');
+      }
+      if (n === 'slot_window') {
+        var dt = form.querySelector('[name=slot_date]'), t = new Date(), pad = function (x) { return (x < 10 ? '0' : '') + x; };
+        if (dt && dt.value === t.getFullYear() + '-' + pad(t.getMonth() + 1) + '-' + pad(t.getDate())) {
+          var end = { morning: 12, afternoon: 17, evening: 19 }[v] || 24, ist = new Date(t.getTime() + (t.getTimezoneOffset() + 330) * 60000);
+          if (ist.getHours() >= end) return msg('That time has already passed today - choose a later slot or another day.');
+        }
+      }
+      return '';
+    }
+    function show(el, m) {
+      var box = $('#e_' + el.dataset.name, form); if (!box) return;
+      el.classList.remove('ring-red-400', 'bg-red-50/40', 'field-ok');
+      if (m) { el.classList.add('ring-red-400', 'bg-red-50/40'); el.setAttribute('aria-invalid', 'true'); box.innerHTML = '<i class="fa-solid fa-circle-exclamation text-xs" aria-hidden="true"></i>'; box.appendChild(document.createTextNode(m)); box.classList.remove('hidden'); }
+      else { el.removeAttribute('aria-invalid'); box.classList.add('hidden'); box.textContent = ''; if (el.value.trim()) el.classList.add('field-ok'); }
+    }
+    var fields = $$('[data-rule]', form);
+    fields.forEach(function (el) {
+      var touched = false;
+      el.addEventListener('blur', function () { touched = true; show(el, check(el)); });
+      el.addEventListener(el.tagName === 'SELECT' || el.type === 'date' ? 'change' : 'input', function () { if (touched || el.getAttribute('aria-invalid')) show(el, check(el)); });
+      if (el.type === 'date') el.addEventListener('change', function () { var w = form.querySelector('[name=slot_window]'); if (w && w.value) show(w, check(w)); });
+    });
+    var consent = form.querySelector('[name=consent]');
+    function consentErr(on) {
+      var box = consent.closest('div'), p = box.querySelector('.consent-err');
+      if (!p) { p = el('p', 'consent-err mt-2 flex items-center gap-1.5 text-sm text-red-600'); p.setAttribute('role', 'alert'); box.appendChild(p); }
+      p.textContent = on ? msg('Consent is required so we can contact you.') : ''; p.style.display = on ? 'flex' : 'none';
+    }
+    if (consent) consent.addEventListener('change', function () { consentErr(!consent.checked); });
+    form.addEventListener('submit', function (e) {
+      var first = null, bad = 0;
+      fields.forEach(function (el) { var m = check(el); show(el, m); if (m) { bad++; if (!first) first = el; } });
+      if (consent && !consent.checked) { consentErr(true); bad++; if (!first) first = consent; }
+      if (bad) {
+        e.preventDefault();
+        if (!summary) { summary = el('p', 'flex items-center gap-2 rounded-xl bg-red-50 p-3 text-sm text-red-700 sm:col-span-2'); summary.setAttribute('role', 'alert'); form.insertBefore(summary, form.firstChild.nextSibling); }
+        summary.innerHTML = '<i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>'; summary.appendChild(document.createTextNode(msg('Please fix the highlighted fields.')));
+        first.scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(function () { first.focus({ preventScroll: true }); }, 350);
+        return;
+      }
+      e.preventDefault();
+      if (form.dataset.sent) return;
+      form.dataset.sent = '1';
+      var label = busyBtn ? busyBtn.innerHTML : '';
+      if (busyBtn) { busyBtn.disabled = true; busyBtn.classList.add('opacity-70', 'cursor-wait'); busyBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> ' + T('Sending…'); }
+      function reopen(text) {
+        delete form.dataset.sent;
+        if (busyBtn) { busyBtn.disabled = false; busyBtn.classList.remove('opacity-70', 'cursor-wait'); busyBtn.innerHTML = label; }
+        if (text) fail(text);
+      }
+      function fail(text) {
+        if (!summary) { summary = el('p', 'flex items-center gap-2 rounded-xl bg-red-50 p-3 text-sm text-red-700 sm:col-span-2'); summary.setAttribute('role', 'alert'); form.insertBefore(summary, form.firstChild.nextSibling); }
+        summary.innerHTML = '<i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>'; summary.appendChild(document.createTextNode(text));
+        summary.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'X-Requested-With': 'XMLHttpRequest', Accept: 'application/json' } })
+        .then(function (r) { return r.json().then(function (j) { return { j: j, status: r.status }; }, function () { return { j: null, status: r.status }; }); })
+        .then(function (x) {
+          if (x.j && x.j.ok) { if (summary) summary.remove(); summary = null; successDialog(form, x.j); form.reset(); fields.forEach(function (f) { f.classList.remove('field-ok'); }); delete form.dataset.sent; if (busyBtn) { busyBtn.disabled = false; busyBtn.classList.remove('opacity-70', 'cursor-wait'); busyBtn.innerHTML = label; } return; }
+          if (x.j && x.j.errors) {
+            var firstBad = null;
+            Object.keys(x.j.errors).forEach(function (k) { var f = form.querySelector('[data-name="' + k + '"]'); if (f) { show(f, x.j.errors[k]); if (!firstBad) firstBad = f; } });
+            reopen(x.j.errors._form || msg('Please fix the highlighted fields.'));
+            if (firstBad) firstBad.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            return;
+          }
+          reopen(x.status === 419 ? T('Session expired. Refresh the page.') : T('Something went wrong. Please try again.'));
+        })
+        .catch(function () { reopen(T('Network error. Please try again.')); });
+    });
+  });
+
   /* ---- chatbot demo ---- */
   var chatForm = $('#chatForm');
   if (chatForm) {

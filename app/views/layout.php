@@ -418,6 +418,25 @@ $ogLocale = current_lang() === 'hi' ? 'hi_IN' : 'en_IN';
 #mobileNav.is-open #navPanel{transform:none}
 body.nav-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){#mobileNav .ov,#navPanel{transition:none}}
+.date-field{position:relative}
+.date-field::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+select option{color:#0f172a}
+.field-ok{--tw-ring-color:#34d399!important}
+/* success dialog */
+.dlg-ov{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:1rem;background:rgba(2,6,23,.62);opacity:0;transition:opacity .3s ease}
+.dlg-ov.on{opacity:1}
+.dlg{position:relative;width:100%;max-width:28rem;overflow:hidden;border-radius:2rem;background:#fff;padding:2.25rem 1.75rem 1.75rem;text-align:center;box-shadow:0 30px 80px -20px rgba(2,6,23,.5);transform:translateY(24px) scale(.94);opacity:0;transition:transform .45s cubic-bezier(.2,1.2,.3,1),opacity .3s ease}
+.dlg-ov.on .dlg{transform:none;opacity:1}
+.tick{width:92px;height:92px;margin:0 auto}
+.tick circle{fill:#dcfce7;stroke:#22c55e;stroke-width:3;stroke-dasharray:289;stroke-dashoffset:289;transform:rotate(-90deg);transform-origin:center;animation:draw .7s .15s ease forwards}
+.tick path{fill:none;stroke:#16a34a;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;animation:draw .45s .75s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.tick{animation:tickpop .5s .1s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes tickpop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+.confetti{position:absolute;left:50%;top:6.2rem;width:9px;height:14px;border-radius:2px;opacity:0;animation:burst 1.3s .7s cubic-bezier(.1,.7,.3,1) forwards}
+@keyframes burst{0%{opacity:1;transform:translate(-50%,0) rotate(0)}100%{opacity:0;transform:translate(calc(-50% + var(--x)),var(--y)) rotate(var(--r))}}
+.dlg .pop{opacity:0;animation:rise .55s cubic-bezier(.2,.8,.2,1) forwards}
+@media (prefers-reduced-motion:reduce){.tick,.tick circle,.tick path,.dlg .pop,.confetti{animation:none!important;opacity:1;stroke-dashoffset:0}.confetti{display:none}.dlg,.dlg-ov{transition:none}}
 @keyframes floaty {
 
             0%,

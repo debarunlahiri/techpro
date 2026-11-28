@@ -76,3 +76,27 @@ The question is outside the approved FAQ ||| सवाल स्वीकृत 
 Offering a human handoff ||| इंसान को सौंपने की पेशकश
 Safer than guessing ||| अंदाज़ा लगाने से ज़्यादा सुरक्षित
 Source: ||| स्रोत:
+This field is required. ||| यह फ़ील्ड ज़रूरी है।
+Enter a valid email address. ||| सही ईमेल पता दर्ज करें।
+Enter a valid phone number. ||| सही फ़ोन नंबर दर्ज करें।
+Please enter a valid name. ||| कृपया सही नाम दर्ज करें।
+Links are not allowed here. ||| यहाँ लिंक की अनुमति नहीं है।
+Please choose a valid option. ||| कृपया सही विकल्प चुनें।
+Please add a little more detail. ||| कृपया थोड़ा और विवरण जोड़ें।
+Please remove extra links - we cannot accept messages with many links. ||| कृपया अतिरिक्त लिंक हटाएँ - हम बहुत सारे लिंक वाले संदेश स्वीकार नहीं कर सकते।
+Enter a valid date. ||| सही तारीख दर्ज करें।
+Choose today or a future date. ||| आज या भविष्य की तारीख चुनें।
+Choose a date within the next 4 months. ||| अगले 4 महीनों के भीतर की तारीख चुनें।
+We are closed on Sundays - please pick Monday to Saturday. ||| रविवार को हम बंद रहते हैं - कृपया सोमवार से शनिवार चुनें।
+That time has already passed today - choose a later slot or another day. ||| आज वह समय बीत चुका है - बाद का स्लॉट या दूसरा दिन चुनें।
+Consent is required so we can contact you. ||| हम आपसे संपर्क कर सकें, इसके लिए सहमति ज़रूरी है।
+Please fix the highlighted fields. ||| कृपया चिह्नित फ़ील्ड ठीक करें।
+Sending… ||| भेज रहे हैं…
+Session expired. Refresh the page. ||| सेशन समाप्त हो गया। पेज रीफ़्रेश करें।
+Something went wrong. Please try again. ||| कुछ गड़बड़ हो गई। कृपया दोबारा कोशिश करें।
+Thank you - we've got it ||| धन्यवाद - हमें मिल गया
+your slot request is in. It is not booked until we confirm it. ||| आपका स्लॉट अनुरोध मिल गया। हमारी पुष्टि तक यह बुक नहीं माना जाएगा।
+your message is in. A member of our team will reply within one business day. ||| आपका संदेश मिल गया। हमारी टीम का कोई सदस्य एक कार्यदिवस के भीतर जवाब देगा।
+Confirmation sent to ||| पुष्टि भेजी गई:
+Back to home ||| होम पर वापस
+Close ||| बंद करें

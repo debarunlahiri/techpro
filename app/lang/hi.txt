@@ -891,3 +891,11 @@ Get directions ||| रास्ता देखें
 More sectors ||| और क्षेत्र
 All solutions ||| सभी समाधान
 Close menu ||| मेनू बंद करें
+Please enter a valid name. ||| कृपया सही नाम दर्ज करें।
+Links are not allowed here. ||| यहाँ लिंक की अनुमति नहीं है।
+Please use a real work or personal email, not a temporary one. ||| कृपया असली कार्य या निजी ईमेल इस्तेमाल करें, अस्थायी नहीं।
+We could not find that email domain. Please check the spelling. ||| हमें वह ईमेल डोमेन नहीं मिला। कृपया वर्तनी जाँचें।
+Choose a date within the next 4 months. ||| अगले 4 महीनों के भीतर की तारीख चुनें।
+We are closed on Sundays - please pick Monday to Saturday. ||| रविवार को हम बंद रहते हैं - कृपया सोमवार से शनिवार चुनें।
+That time has already passed today - choose a later slot or another day. ||| आज वह समय बीत चुका है - बाद का स्लॉट या दूसरा दिन चुनें।
+Please remove extra links - we cannot accept messages with many links. ||| कृपया अतिरिक्त लिंक हटाएँ - हम बहुत सारे लिंक वाले संदेश स्वीकार नहीं कर सकते।

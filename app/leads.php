@@ -101,6 +101,31 @@ function form_stamp_ok(string $s): bool
     return $age >= 3 && $age <= 7200;
 }
 
+/** Indian mobile (10 digits, starts 6-9, optional +91 / 91 / 0 prefix) or international number (+CC, 8-15 digits). */
+function valid_phone(string $v): bool
+{
+    if (!preg_match('/^\+?[0-9 ()\-]{7,20}$/', $v)) return false;
+    $d = preg_replace('/\D/', '', $v);
+    if (str_starts_with(trim($v), '+') && !str_starts_with($d, '91')) return strlen($d) >= 8 && strlen($d) <= 15;
+    if (strlen($d) === 12 && str_starts_with($d, '91')) $d = substr($d, 2);
+    if (strlen($d) === 11 && str_starts_with($d, '0')) $d = substr($d, 1);
+    return (bool)preg_match('/^[6-9][0-9]{9}$/', $d);
+}
+
+/** Basic email verification: syntax, throw-away domains, and (when DNS is available) a real mail/A record. */
+function email_deliverable(string $email): ?string
+{
+    if (!filter_var($email, FILTER_VALIDATE_EMAIL)) return 'Enter a valid email address.';
+    $domain = strtolower(substr(strrchr($email, '@'), 1));
+    static $throwaway = ['mailinator.com', 'guerrillamail.com', '10minutemail.com', 'tempmail.com', 'temp-mail.org', 'yopmail.com', 'trashmail.com', 'getnada.com', 'sharklasers.com', 'dispostable.com', 'maildrop.cc', 'fakeinbox.com'];
+    if (in_array($domain, $throwaway, true)) return 'Please use a real work or personal email, not a temporary one.';
+    if (function_exists('checkdnsrr') && strpos($domain, '.') !== false) {
+        $ok = @checkdnsrr($domain . '.', 'MX') || @checkdnsrr($domain . '.', 'A') || @checkdnsrr($domain . '.', 'AAAA');
+        if (!$ok && @gethostbyname($domain . '.') === $domain . '.') return 'We could not find that email domain. Please check the spelling.';
+    }
+    return null;
+}
+
 /** @return array{0: array<string,string>, 1: array<string,string>} [errors, clean] */
 function validate_form(array $defs, array $in): array
 {
@@ -115,17 +140,28 @@ function validate_form(array $defs, array $in): array
         if ($f['required'] && $v === '') {
             $err[$n] = 'This field is required.';
         } elseif ($v !== '') {
-            if ($f['type'] === 'email' && !filter_var($v, FILTER_VALIDATE_EMAIL)) $err[$n] = 'Enter a valid email address.';
-            if ($f['type'] === 'tel' && !preg_match('/^\+?[0-9 ()\-]{7,20}$/', $v)) $err[$n] = 'Enter a valid phone number.';
+            if ($f['type'] === 'email' && ($m = email_deliverable($v))) $err[$n] = $m;
+            if ($f['type'] === 'tel' && !valid_phone($v)) $err[$n] = 'Enter a valid phone number.';
+            if (in_array($n, ['name', 'business'], true)) {
+                if (mb_strlen($v) < 2 || !preg_match('/\p{L}/u', $v)) $err[$n] = 'Please enter a valid name.';
+                elseif (preg_match('#https?://|www\.#i', $v)) $err[$n] = 'Links are not allowed here.';
+            }
+            if ($f['type'] === 'textarea' && preg_match_all('#https?://|www\.#i', $v) > 2) $err[$n] = 'Please remove extra links - we cannot accept messages with many links.';
             if ($f['type'] === 'select' && !array_key_exists($v, $f['options'])) $err[$n] = 'Please choose a valid option.';
             if ($f['type'] === 'date') {
                 $d = DateTime::createFromFormat('Y-m-d', $v);
                 if (!$d || $d->format('Y-m-d') !== $v) $err[$n] = 'Enter a valid date.';
                 elseif ($d < new DateTime('today')) $err[$n] = 'Choose today or a future date.';
+                elseif ($d > new DateTime('+120 days')) $err[$n] = 'Choose a date within the next 4 months.';
+                elseif ($d->format('N') === '7') $err[$n] = 'We are closed on Sundays - please pick Monday to Saturday.';
             }
             if (!empty($f['min']) && mb_strlen($v) < $f['min']) $err[$n] = 'Please add a little more detail.';
         }
         $clean[$n] = $v;
+    }
+    if (isset($clean['slot_date'], $clean['slot_window']) && empty($err['slot_date']) && empty($err['slot_window']) && $clean['slot_date'] === date('Y-m-d')) {
+        $endHour = ['morning' => 12, 'afternoon' => 17, 'evening' => 19][$clean['slot_window']] ?? 24;
+        if ((int)date('G') >= $endHour) $err['slot_window'] = 'That time has already passed today - choose a later slot or another day.';
     }
     if (empty($in['consent'])) $err['consent'] = 'Consent is required so we can contact you.';
     return [$err, $clean];
