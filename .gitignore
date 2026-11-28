@@ -1,0 +1,102 @@
+# ---------------------------------------------------------------
+# Secrets and local configuration
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------------------------------------------------------------
+# App runtime data (never commit: database, logs, secrets, first admin login)
+# ---------------------------------------------------------------
+storage/*.sqlite
+storage/*.sqlite-*
+storage/*.sqlite3
+storage/*.db
+storage/*.log
+storage/.secret
+storage/initial-admin.txt
+storage/cache/
+storage/sessions/
+storage/uploads/
+# keep the access-denied file that protects storage/
+!storage/.htaccess
+
+# ---------------------------------------------------------------
+# macOS
+# ---------------------------------------------------------------
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.apdisk
+Icon?
+*.icloud
+
+# ---------------------------------------------------------------
+# Windows / Linux
+# ---------------------------------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ---------------------------------------------------------------
+# Editors and IDEs
+# ---------------------------------------------------------------
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+*.swp
+*.swo
+.project
+.settings/
+.buildpath
+nbproject/
+
+# ---------------------------------------------------------------
+# Dependencies and build output
+# ---------------------------------------------------------------
+vendor/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.sass-cache/
+.cache/
+dist/
+build/
+
+# ---------------------------------------------------------------
+# Logs, temp files, backups
+# ---------------------------------------------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.sql.gz
+
+# ---------------------------------------------------------------
+# Tooling / local assistants / test artifacts
+# ---------------------------------------------------------------
+.claude/settings.local.json
+.phpunit.result.cache
+.php-cs-fixer.cache
+coverage/

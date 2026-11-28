@@ -1,0 +1,9 @@
+{
+  "printWidth": 120,
+  "tabWidth": 4,
+  "singleQuote": true,
+  "trailingComma": "es5",
+  "semi": true,
+  "phpVersion": "8.2",
+  "overrides": [{ "files": "*.js", "options": { "tabWidth": 2 } }]
+}

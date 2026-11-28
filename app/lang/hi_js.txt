@@ -1,0 +1,78 @@
+# strings used by assets/app.js (English ||| Hindi)
+Thinking… ||| सोच रहा हूँ…
+Sorry, something went wrong. ||| क्षमा करें, कुछ गड़बड़ हो गई।
+Unexpected response. ||| अनपेक्षित जवाब मिला।
+Source: sample FAQ # ||| स्रोत: सैंपल FAQ #
+In a real deployment, a team member would be offered here. ||| असली डिप्लॉयमेंट में यहाँ टीम के किसी सदस्य से जोड़ने का विकल्प मिलेगा।
+Network error. Please try again. ||| नेटवर्क त्रुटि। कृपया दोबारा कोशिश करें।
+Something went wrong. ||| कुछ गड़बड़ हो गई।
+Your preliminary suggestion ||| आपका प्रारंभिक सुझाव
+SUGGESTION ||| सुझाव
+Example workflow: ||| उदाहरण वर्कफ़्लो:
+Want to talk it through? Request a consultation ||| बात करके समझना चाहते हैं? परामर्श का अनुरोध करें
+Phone / WhatsApp (optional) ||| फ़ोन / WhatsApp (वैकल्पिक)
+I agree to be contacted about this assessment and to the processing of my details as described in the Privacy Policy. I can withdraw consent at any time. ||| मैं इस असेसमेंट के बारे में संपर्क किए जाने और गोपनीयता नीति में बताए अनुसार अपनी जानकारी के प्रसंस्करण के लिए सहमत हूँ। मैं कभी भी सहमति वापस ले सकता/सकती हूँ।
+Thank you - we will be in touch within one business day. ||| धन्यवाद - हम एक कार्यदिवस के भीतर आपसे संपर्क करेंगे।
+Could not submit. ||| जमा नहीं हो सका।
+Property enquiry ||| प्रॉपर्टी पूछताछ
+Quotation request (RFQ) ||| कोटेशन अनुरोध (RFQ)
+Complaint / refund ||| शिकायत / रिफ़ंड
+intent: site visit · budget: ~80 lakh · type: 2BHK ||| मंशा: साइट विज़िट · बजट: ~80 लाख · प्रकार: 2BHK
+item: part A-114 · qty: 200 ||| आइटम: पार्ट A-114 · मात्रा: 200
+sentiment: negative · topic: refund ||| भावना: नकारात्मक · विषय: रिफ़ंड
+Sales executive (real estate) ||| सेल्स एग्ज़ीक्यूटिव (रियल एस्टेट)
+Sales manager ||| सेल्स मैनेजर
+Support lead (priority) ||| सपोर्ट लीड (प्राथमिकता)
+Agent reviews summary, confirms visit slot with the buyer. ||| एजेंट सारांश की समीक्षा करता है और खरीदार के साथ विज़िट स्लॉट पक्का करता है।
+Manager reviews AI-drafted quote and approves before it is sent. ||| मैनेजर AI द्वारा बनाए कोट की समीक्षा करता है और भेजने से पहले मंज़ूर करता है।
+Low confidence & sensitive: routed straight to a person. No refund is issued automatically. ||| कम भरोसा और संवेदनशील: सीधे व्यक्ति को भेजा गया। कोई रिफ़ंड अपने-आप जारी नहीं होता।
+1. Enquiry received ||| 1. पूछताछ मिली
+Arrives via website form / WhatsApp (sandbox message). ||| वेबसाइट फ़ॉर्म / WhatsApp से आती है (सैंडबॉक्स संदेश)।
+2. AI classification ||| 2. AI वर्गीकरण
+Category: ||| श्रेणी:
+confidence ||| भरोसा
+3. Validation ||| 3. सत्यापन
+Confidence below threshold → flagged for human review. ||| भरोसा सीमा से कम → मानवीय समीक्षा के लिए चिह्नित।
+Fields validated against schema; duplicates checked. ||| फ़ील्ड स्कीमा से सत्यापित; डुप्लिकेट जाँचे गए।
+4. CRM record ||| 4. CRM रिकॉर्ड
+Lead created with source, consent and summary. Owner: ||| स्रोत, सहमति और सारांश के साथ लीड बनी। ज़िम्मेदार:
+5. Approval step ||| 5. मंज़ूरी चरण
+5. Notification ||| 5. सूचना
+A person must approve before anything is sent to the customer. ||| ग्राहक को कुछ भी भेजने से पहले किसी व्यक्ति की मंज़ूरी ज़रूरी है।
+Owner notified with an SLA timer. ||| SLA टाइमर के साथ ज़िम्मेदार को सूचित किया गया।
+6. Human follow-up ||| 6. मानवीय फ़ॉलो-अप
+Unexpected response. ||| अनपेक्षित जवाब।
+You might also ask: ||| आप यह भी पूछ सकते हैं:
+Book a visit (sandbox) ||| विज़िट बुक करें (सैंडबॉक्स)
+Your name ||| आपका नाम
+Phone (fake is fine) ||| फ़ोन (नकली नंबर भी चलेगा)
+Today, 5:00 PM ||| आज, शाम 5:00 बजे
+Tomorrow, 10:00 AM ||| कल, सुबह 10:00 बजे
+Tomorrow, 4:00 PM ||| कल, शाम 4:00 बजे
+Confirm booking ||| बुकिंग पक्की करें
+Sandbox - nothing is sent anywhere. ||| सैंडबॉक्स - कहीं कुछ नहीं भेजा जाता।
+Guest ||| अतिथि
+Visit booked (sandbox) ||| विज़िट बुक हुई (सैंडबॉक्स)
+Lead created in CRM (sandbox) ||| CRM में लीड बनी (सैंडबॉक्स)
+WhatsApp confirmation queued (sandbox) ||| WhatsApp पुष्टि कतार में (सैंडबॉक्स)
+Sent only after you confirm in a real deployment ||| असली डिप्लॉयमेंट में आपकी पुष्टि के बाद ही भेजा जाता है
+Done! ||| हो गया!
+your visit is booked for ||| आपकी विज़िट बुक हो गई है:
+A coordinator will confirm by message. ||| कोऑर्डिनेटर संदेश से पुष्टि करेगा।
+Talk to a person ||| किसी व्यक्ति से बात करें
+In a real deployment a team member would join this chat now with the full transcript. ||| असली डिप्लॉयमेंट में टीम का कोई सदस्य अब पूरी बातचीत के साथ इस चैट में जुड़ जाता।
+Question received ||| सवाल मिला
+Searching the knowledge base ||| नॉलेज बेस में खोज रहा है
+Looking through the approved FAQ… ||| स्वीकृत FAQ में देख रहा है…
+Checked ||| जाँचे गए
+approved answers ||| स्वीकृत जवाब
+Friendly reply ||| मित्रवत जवाब
+No lookup needed for small talk ||| सामान्य बातचीत के लिए खोज की ज़रूरत नहीं
+Best match found ||| सबसे अच्छा मेल मिला
+Answer written from that source only ||| जवाब केवल उसी स्रोत से लिखा गया
+No guessing, no made-up facts ||| कोई अंदाज़ा नहीं, कोई मनगढ़ंत बात नहीं
+No reliable match ||| कोई भरोसेमंद मेल नहीं
+The question is outside the approved FAQ ||| सवाल स्वीकृत FAQ से बाहर है
+Offering a human handoff ||| इंसान को सौंपने की पेशकश
+Safer than guessing ||| अंदाज़ा लगाने से ज़्यादा सुरक्षित
+Source: ||| स्रोत:

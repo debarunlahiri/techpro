@@ -1,0 +1,893 @@
+# English ||| Hindi   (one pair per line; exact English text; "&" plain, not &amp;)
+Home ||| होम
+Skip to content ||| मुख्य सामग्री पर जाएँ
+Book a Free Consultation ||| मुफ़्त परामर्श बुक करें
+WhatsApp us ||| WhatsApp पर संपर्क करें
+Solutions ||| समाधान
+Explore ||| एक्सप्लोर करें
+Industries ||| उद्योग
+Interactive demos ||| इंटरैक्टिव डेमो
+Case studies ||| केस स्टडी
+Resources & FAQs ||| संसाधन और FAQ
+Contact ||| संपर्क करें
+Custom solution brief ||| कस्टम समाधान ब्रीफ़
+Legal ||| कानूनी
+Privacy Policy ||| गोपनीयता नीति
+Terms ||| नियम
+Cookie & tracking notice ||| कुकी और ट्रैकिंग सूचना
+Data processing ||| डेटा प्रोसेसिंग
+Staff sign in ||| स्टाफ़ साइन इन
+We use essential cookies to run this site. With your permission we also record anonymous, first-party usage events (no personal data) to improve it. ||| यह साइट चलाने के लिए हम ज़रूरी कुकीज़ का उपयोग करते हैं। आपकी अनुमति से हम इसे बेहतर बनाने के लिए गुमनाम, फ़र्स्ट-पार्टी उपयोग इवेंट (कोई व्यक्तिगत डेटा नहीं) भी दर्ज करते हैं।
+Details ||| विवरण
+Decline ||| अस्वीकार करें
+Accept ||| स्वीकार करें
+Demos ||| डेमो
+Case Studies ||| केस स्टडी
+Resources ||| संसाधन
+About ||| हमारे बारे में
+Menu ||| मेनू
+Primary ||| मुख्य
+Mobile ||| मोबाइल
+Chat on WhatsApp ||| WhatsApp पर चैट करें
+Cookie notice ||| कुकी सूचना
+Breadcrumb ||| ब्रेडक्रंब
+AI Business Assessment ||| AI बिज़नेस असेसमेंट
+Answer a few questions for a ||| कुछ सवालों के जवाब दें और पाएँ एक
+preliminary ||| प्रारंभिक
+suggestion of where AI and automation might help. It is not an audit or a quotation. ||| सुझाव कि AI और ऑटोमेशन कहाँ मदद कर सकते हैं। यह कोई ऑडिट या कोटेशन नहीं है।
+See my suggestion ||| मेरा सुझाव देखें
+Page not found ||| पेज नहीं मिला
+The page you are looking for doesn't exist or has moved. ||| आप जिस पेज को खोज रहे हैं वह मौजूद नहीं है या हटा दिया गया है।
+Go to home ||| होम पर जाएँ
+Talk to us about this ||| इस बारे में हमसे बात करें
+All demos use fictional or sandbox data and are clearly labelled. Nothing here sends messages to real customers. ||| सभी डेमो काल्पनिक या सैंडबॉक्स डेटा का उपयोग करते हैं और स्पष्ट रूप से चिह्नित हैं। यहाँ से असली ग्राहकों को कोई संदेश नहीं भेजा जाता।
+Voice and document-summariser demos will be added after privacy, rate limits and running costs have been tested. ||| वॉइस और डॉक्यूमेंट-समराइज़र डेमो तब जोड़े जाएँगे जब गोपनीयता, रेट लिमिट और संचालन लागत का परीक्षण हो जाएगा।
+Sample AI chatbot ||| सैंपल AI चैटबॉट
+Ask a fictional home-services business about hours, booking, pricing policy and warranty. Answers cite their source; unknown questions trigger a handoff. ||| एक काल्पनिक होम-सर्विस कंपनी से समय, बुकिंग, मूल्य नीति और वारंटी के बारे में पूछें। जवाब अपना स्रोत बताते हैं; अज्ञात सवाल इंसान को सौंप दिए जाते हैं।
+Daily quota applies ||| दैनिक सीमा लागू
+Workflow simulator ||| वर्कफ़्लो सिमुलेटर
+Enquiry → AI classification → CRM → human follow-up, using sandbox data. ||| पूछताछ → AI वर्गीकरण → CRM → मानवीय फ़ॉलो-अप, सैंडबॉक्स डेटा के साथ।
+Sandbox only ||| केवल सैंडबॉक्स
+A short, conditional questionnaire that produces a preliminary suggestion and an optional consultation request. ||| एक छोटी, शर्त-आधारित प्रश्नावली जो प्रारंभिक सुझाव देती है और वैकल्पिक परामर्श अनुरोध का विकल्प भी।
+Preliminary, not an audit ||| प्रारंभिक, ऑडिट नहीं
+We only publish results that are real, measured and approved by the client. ||| हम केवल वही नतीजे प्रकाशित करते हैं जो वास्तविक हों, मापे गए हों और क्लाइंट द्वारा स्वीकृत हों।
+First case studies in preparation ||| पहली केस स्टडी तैयार हो रही हैं
+No client results are published here yet, and we will not substitute invented figures or anonymous testimonials. This page will fill as engagements complete and clients give permission. ||| यहाँ अभी तक कोई क्लाइंट परिणाम प्रकाशित नहीं हुए हैं, और हम मनगढ़ंत आँकड़े या गुमनाम प्रशंसापत्र नहीं डालेंगे। प्रोजेक्ट पूरे होने और क्लाइंट की अनुमति मिलने पर यह पेज भरता जाएगा।
+What every case study will contain ||| हर केस स्टडी में क्या होगा
+Baseline ||| बेसलाइन
+- how the process performed before (volumes, response time, effort). ||| - पहले प्रक्रिया कैसी चल रही थी (वॉल्यूम, प्रतिक्रिया समय, मेहनत)।
+Method ||| तरीका
+- what was built, which integrations, what stayed human-reviewed. ||| - क्या बनाया गया, कौन-से इंटीग्रेशन, और क्या मानवीय समीक्षा में रहा।
+Result ||| परिणाम
+- measured change, with how it was measured. ||| - मापा गया बदलाव, और उसे कैसे मापा गया।
+Timeframe ||| समय-सीमा
+- build and measurement period. ||| - निर्माण और मापन की अवधि।
+Permission ||| अनुमति
+- explicit client approval to publish. ||| - प्रकाशन के लिए क्लाइंट की स्पष्ट मंज़ूरी।
+Discuss a pilot with us ||| हमारे साथ पायलट पर चर्चा करें
+Who it is for ||| यह किसके लिए है
+The problem it solves ||| यह कौन-सी समस्या हल करता है
+Use cases & workflows ||| उपयोग के मामले और वर्कफ़्लो
+Features & deliverables ||| फ़ीचर और डिलीवरेबल
+Integrations ||| इंटीग्रेशन
+How implementation works ||| कार्यान्वयन कैसे होता है
+What we need from you ||| हमें आपसे क्या चाहिए
+Security, privacy & human review ||| सुरक्षा, गोपनीयता और मानवीय समीक्षा
+Limitations ||| सीमाएँ
+Pricing approach ||| मूल्य निर्धारण का तरीका
+FAQ ||| FAQ
+Next step ||| अगला कदम
+Tell us your use case and volumes and we will reply with a scoped plan. ||| हमें अपना उपयोग-मामला और वॉल्यूम बताएँ, हम एक स्पष्ट योजना के साथ जवाब देंगे।
+Related ||| संबंधित
+All AI solutions ||| सभी AI समाधान
+Solutions by industry ||| उद्योग के अनुसार समाधान
+Book a Demo ||| डेमो बुक करें
+Request a Consultation ||| परामर्श का अनुरोध करें
+Try the sample chatbot ||| सैंपल चैटबॉट आज़माएँ
+See the workflow simulator ||| वर्कफ़्लो सिमुलेटर देखें
+Take the AI Business Assessment ||| AI बिज़नेस असेसमेंट लें
+AI solutions by industry ||| उद्योग के अनुसार AI समाधान
+We start with three verticals where we can show a distinct, realistic workflow, rather than publishing thin pages for every sector. ||| हम हर सेक्टर के लिए सतही पेज बनाने के बजाय तीन ऐसे क्षेत्रों से शुरुआत करते हैं जहाँ हम अलग और यथार्थवादी वर्कफ़्लो दिखा सकें।
+Other segments we scope on request ||| अन्य सेगमेंट जिन्हें हम अनुरोध पर स्कोप करते हैं
+Segment ||| सेगमेंट
+High-value problem ||| अहम समस्या
+Suggested bundle ||| सुझाया गया पैकेज
+Discuss your industry ||| अपने उद्योग पर चर्चा करें
+AI solutions & business automation for Indian businesses ||| भारतीय व्यवसायों के लिए AI समाधान और बिज़नेस ऑटोमेशन
+Transform Your Business with ||| अपने बिज़नेस को बदलें
+AI-Powered Solutions ||| AI-संचालित समाधानों से
+From intelligent chatbots and voice agents to AI-enabled websites and workflow automation, TechPro helps businesses improve customer experience and reduce repetitive work. ||| स्मार्ट चैटबॉट और वॉइस एजेंट से लेकर AI-सक्षम वेबसाइट और वर्कफ़्लो ऑटोमेशन तक, TechPro व्यवसायों को ग्राहक अनुभव बेहतर बनाने और दोहराए जाने वाले काम घटाने में मदद करता है।
+Explore Solutions ||| समाधान देखें
+Human review built in ||| मानवीय समीक्षा शामिल
+Secure, server-side AI ||| सुरक्षित, सर्वर-साइड AI
+Measured vs. baseline ||| बेसलाइन से तुलना में मापा गया
+Sample assistant ||| सैंपल असिस्टेंट
+Online - demo ||| ऑनलाइन - डेमो
+Do you offer same-day service? ||| क्या आप उसी दिन सर्विस देते हैं?
+We try to arrive the same day for urgent issues when slots exist, but it isn't guaranteed. ||| जब स्लॉट उपलब्ध हों तो हम ज़रूरी समस्याओं के लिए उसी दिन पहुँचने की कोशिश करते हैं, लेकिन यह गारंटी नहीं है।
+Source: FAQ #5 ||| स्रोत: FAQ #5
+Can you fix my car? ||| क्या आप मेरी कार ठीक कर सकते हैं?
+That isn't in my knowledge base - let me pass you to a team member. ||| यह मेरे नॉलेज बेस में नहीं है - मैं आपको टीम के किसी सदस्य से जोड़ता हूँ।
+Human handoff ||| इंसान को हैंडऑफ़
+Lead created in CRM ||| CRM में लीड बनी
+Consent & source recorded ||| सहमति और स्रोत दर्ज
+Built for ||| इनके लिए बना
+Real estate ||| रियल एस्टेट
+Clinics (admin) ||| क्लिनिक (प्रशासनिक)
+Education ||| शिक्षा
+Retail & e-commerce ||| रिटेल और ई-कॉमर्स
+Distributors ||| वितरक
+Professional services ||| प्रोफ़ेशनल सर्विसेज़
+Learn more ||| और जानें
+See the workflow ||| वर्कफ़्लो देखें
+Six core solutions ||| छह मुख्य समाधान
+Start with the problem that costs you most. Each service page explains deliverables, integrations, limits and how engagement works. ||| उस समस्या से शुरू करें जो आपको सबसे ज़्यादा महँगी पड़ती है। हर सर्विस पेज डिलीवरेबल, इंटीग्रेशन, सीमाएँ और काम करने का तरीका समझाता है।
+What you can expect ||| आप क्या उम्मीद कर सकते हैं
+Outcomes we design for and measure - not promises of specific numbers. ||| ऐसे नतीजे जिनके लिए हम डिज़ाइन करते और जिन्हें मापते हैं - खास आँकड़ों के वादे नहीं।
+Faster first response ||| तेज़ पहला जवाब
+Enquiries get an immediate, useful reply even outside office hours. ||| ऑफ़िस समय के बाद भी पूछताछ को तुरंत और काम का जवाब मिलता है।
+Less repetitive work ||| कम दोहराव वाला काम
+Routine questions and data entry move off your team's plate. ||| रोज़मर्रा के सवाल और डेटा एंट्री आपकी टीम से हट जाती है।
+Structured lead capture ||| व्यवस्थित लीड कैप्चर
+Every enquiry lands in your CRM with source and consent recorded. ||| हर पूछताछ स्रोत और सहमति के साथ आपके CRM में पहुँचती है।
+Better visibility ||| बेहतर दृश्यता
+Dashboards show pipeline, response times and AI cost. ||| डैशबोर्ड पाइपलाइन, प्रतिक्रिया समय और AI लागत दिखाते हैं।
+We begin with a few verticals where we can show a distinct workflow. ||| हम कुछ ऐसे क्षेत्रों से शुरुआत करते हैं जहाँ हम अलग वर्कफ़्लो दिखा सकें।
+Team collaborating around a laptop ||| लैपटॉप के आसपास मिलकर काम करती टीम
+30 min ||| 30 मिनट
+free scoping consultation ||| मुफ़्त स्कोपिंग परामर्श
+Why TechPro ||| TechPro क्यों
+Practical AI, built around your team ||| आपकी टीम के हिसाब से बना व्यावहारिक AI
+We start with one workflow worth automating, measure it against a baseline, and keep people in the loop where it matters. ||| हम ऑटोमेट करने लायक एक वर्कफ़्लो से शुरू करते हैं, उसे बेसलाइन से मापते हैं, और जहाँ ज़रूरी हो वहाँ इंसानों को शामिल रखते हैं।
+Outcome first ||| पहले नतीजा
+Business problem and baseline before technology. ||| तकनीक से पहले बिज़नेस समस्या और बेसलाइन।
+Secure by default ||| डिफ़ॉल्ट रूप से सुरक्षित
+Provider keys stay server-side; access is logged. ||| प्रोवाइडर की कुंजियाँ सर्वर-साइड रहती हैं; एक्सेस लॉग होता है।
+Human in the loop ||| इंसान हमेशा शामिल
+Review, fallbacks and handoff are designed in. ||| समीक्षा, फ़ॉलबैक और हैंडऑफ़ शुरू से डिज़ाइन में शामिल हैं।
+Try it yourself ||| खुद आज़माएँ
+Sandbox demos using fictional data - nothing you type triggers real messages. ||| काल्पनिक डेटा वाले सैंडबॉक्स डेमो - आप जो लिखते हैं उससे कोई असली संदेश नहीं जाता।
+Ask a fictional home-services company questions and see answers with sources. ||| एक काल्पनिक होम-सर्विस कंपनी से सवाल पूछें और स्रोत सहित जवाब देखें।
+Watch an enquiry move through AI classification, CRM and human follow-up. ||| देखें कि पूछताछ AI वर्गीकरण, CRM और मानवीय फ़ॉलो-अप से कैसे गुज़रती है।
+Answer a few questions for a preliminary suggestion of where AI could help. ||| AI कहाँ मदद कर सकता है, इसका प्रारंभिक सुझाव पाने के लिए कुछ सवालों के जवाब दें।
+Open demo ||| डेमो खोलें
+How TechPro works ||| TechPro कैसे काम करता है
+A clear path from first conversation to ongoing support. ||| पहली बातचीत से लेकर निरंतर सहयोग तक का साफ़ रास्ता।
+Start with a conversation ||| बातचीत से शुरुआत करें
+Book a consultation ||| परामर्श बुक करें
+We publish results only with baseline, method, timeframe and client permission. ||| हम नतीजे केवल बेसलाइन, तरीका, समय-सीमा और क्लाइंट की अनुमति के साथ प्रकाशित करते हैं।
+Our first verified case studies are being prepared with clients. Until they are published, we will not show invented numbers or unnamed "success stories". ||| हमारी पहली सत्यापित केस स्टडी क्लाइंट के साथ तैयार की जा रही हैं। जब तक वे प्रकाशित नहीं होतीं, हम मनगढ़ंत आँकड़े या बेनाम "सफलता की कहानियाँ" नहीं दिखाएँगे।
+How we document results ||| हम नतीजे कैसे दर्ज करते हैं
+Engagement models ||| एंगेजमेंट मॉडल
+Transparent structure; we quote after scoping because usage costs differ by volume. ||| पारदर्शी ढाँचा; हम स्कोपिंग के बाद कोट देते हैं क्योंकि उपयोग-लागत वॉल्यूम के अनुसार बदलती है।
+Offer ||| ऑफ़र
+Billing model ||| बिलिंग मॉडल
+What drives cost ||| लागत किस पर निर्भर है
+Every proposal states inclusions, exclusions, third-party charges, usage caps, overage rates, data ownership, support hours, SLA, change-request process and renewal terms. ||| हर प्रस्ताव में शामिल व उसके बाहर की चीज़ें, थर्ड-पार्टी शुल्क, उपयोग सीमा, अतिरिक्त दरें, डेटा स्वामित्व, सपोर्ट घंटे, SLA, बदलाव-अनुरोध प्रक्रिया और नवीनीकरण की शर्तें लिखी होती हैं।
+Frequently asked questions ||| अक्सर पूछे जाने वाले सवाल
+More questions and glossary ||| और सवाल व शब्दावली
+Ready to find your first practical AI win? ||| अपनी पहली व्यावहारिक AI जीत पाने के लिए तैयार हैं?
+A 30-minute consultation to identify one workflow worth automating - no obligation. ||| ऑटोमेट करने लायक एक वर्कफ़्लो पहचानने के लिए 30 मिनट का परामर्श - कोई बाध्यता नहीं।
+Send a solution brief ||| समाधान ब्रीफ़ भेजें
+Meet the assistant for ||| मिलिए असिस्टेंट से -
+BrightPath Home Services ||| BrightPath Home Services
+fictional ||| काल्पनिक
+company. It answers only from a sample FAQ and says so when it doesn't know. ||| कंपनी। यह केवल सैंपल FAQ से जवाब देता है और जवाब न पता हो तो साफ़ बता देता है।
+DEMO ||| डेमो
+- fictional data. Don't enter personal or confidential information. Daily usage limits apply. Questions are not stored; only usage counts are logged. ||| - काल्पनिक डेटा। व्यक्तिगत या गोपनीय जानकारी न डालें। दैनिक उपयोग सीमा लागू है। सवाल सहेजे नहीं जाते; केवल उपयोग की गिनती दर्ज होती है।
+Hi! I'm the BrightPath sample assistant. Ask about services, hours, booking, pricing policy, areas or warranty. ||| नमस्ते! मैं BrightPath का सैंपल असिस्टेंट हूँ। सेवाओं, समय, बुकिंग, मूल्य नीति, क्षेत्र या वारंटी के बारे में पूछें।
+Your question ||| आपका सवाल
+Send ||| भेजें
+Want an assistant like this trained on your own content? ||| क्या आप अपने कंटेंट पर ऐसा असिस्टेंट ट्रेन करवाना चाहते हैं?
+Resources, FAQs & glossary ||| संसाधन, FAQ और शब्दावली
+Guides ||| गाइड
+Glossary ||| शब्दावली
+Thank you - we've got it ||| धन्यवाद - हमें मिल गया
+Back to home ||| होम पर वापस
+Try the demos ||| डेमो आज़माएँ
+Please fix the highlighted fields. ||| कृपया चिह्नित फ़ील्ड ठीक करें।
+Leave empty ||| खाली छोड़ें
+Prefer a direct channel? ||| सीधा माध्यम पसंद है?
+WhatsApp ||| WhatsApp
+or ||| या
+Who we are ||| हम कौन हैं
+operates this website. Contact: ||| यह वेबसाइट चलाता है। संपर्क:
+What we collect ||| हम क्या एकत्र करते हैं
+Details you submit in forms (name, business, work email, phone, requirements); attribution data (UTM parameters, referrer host, landing page); consent records (time and wording); anonymous usage events if you accept analytics; and aggregated demo usage counts. Demo chat messages are not stored. ||| फ़ॉर्म में आपके द्वारा दी गई जानकारी (नाम, बिज़नेस, कार्य ईमेल, फ़ोन, ज़रूरतें); एट्रिब्यूशन डेटा (UTM पैरामीटर, रेफ़रर होस्ट, लैंडिंग पेज); सहमति के रिकॉर्ड (समय और शब्द); यदि आप एनालिटिक्स स्वीकार करें तो गुमनाम उपयोग इवेंट; और डेमो उपयोग की कुल गिनती। डेमो चैट संदेश सहेजे नहीं जाते।
+Why and on what basis ||| क्यों और किस आधार पर
+To respond to your enquiry, schedule consultations and operate our sales pipeline - based on your consent given on each form. Analytics events are recorded only if you accept them. ||| आपकी पूछताछ का जवाब देने, परामर्श तय करने और हमारी सेल्स पाइपलाइन चलाने के लिए - हर फ़ॉर्म पर दी गई आपकी सहमति के आधार पर। एनालिटिक्स इवेंट केवल तभी दर्ज होते हैं जब आप उन्हें स्वीकार करें।
+Retention ||| अवधारण (रिटेंशन)
+Enquiry records are kept while the relationship is active and for a limited period afterwards, then deleted or anonymised. [Define exact period with counsel.] ||| पूछताछ के रिकॉर्ड संबंध सक्रिय रहने तक और उसके बाद सीमित अवधि तक रखे जाते हैं, फिर हटा दिए जाते हैं या गुमनाम कर दिए जाते हैं। [सटीक अवधि वकील के साथ तय करें।]
+Your choices ||| आपके विकल्प
+You can withdraw consent, or request access, correction or deletion, by emailing ||| आप सहमति वापस ले सकते हैं, या एक्सेस, सुधार अथवा हटाने का अनुरोध कर सकते हैं, इस पते पर ईमेल करके:
+. We erase personal data from our CRM on verified request. ||| । सत्यापित अनुरोध पर हम अपने CRM से व्यक्तिगत डेटा मिटा देते हैं।
+Processors ||| प्रोसेसर
+We use hosting, email and (if enabled) AI providers as processors under data-processing terms. [List current processors before launch.] ||| हम डेटा-प्रोसेसिंग शर्तों के तहत होस्टिंग, ईमेल और (यदि सक्षम हो) AI प्रोवाइडर को प्रोसेसर के रूप में उपयोग करते हैं। [लॉन्च से पहले मौजूदा प्रोसेसर की सूची दें।]
+Legal review ||| कानूनी समीक्षा
+This text is a working draft. Have counsel map the DPDP Act, 2023 and DPDP Rules, 2025 obligations - which commence in phases - before launch. ||| यह पाठ एक कार्यशील मसौदा है। लॉन्च से पहले वकील से DPDP अधिनियम, 2023 और DPDP नियम, 2025 के दायित्वों का मिलान करवाएँ - जो चरणों में लागू होते हैं।
+Terms of Use ||| उपयोग की शर्तें
+Use of this site ||| इस साइट का उपयोग
+Content is general information, not professional advice. Demos use fictional data and may be unavailable or limited without notice. ||| सामग्री सामान्य जानकारी है, पेशेवर सलाह नहीं। डेमो काल्पनिक डेटा का उपयोग करते हैं और बिना सूचना के अनुपलब्ध या सीमित हो सकते हैं।
+No guarantees ||| कोई गारंटी नहीं
+AI outputs may be inaccurate. Descriptions of services do not guarantee particular savings, rankings or results. ||| AI के आउटपुट गलत हो सकते हैं। सेवाओं के विवरण किसी खास बचत, रैंकिंग या नतीजे की गारंटी नहीं देते।
+Intellectual property ||| बौद्धिक संपदा
+Site content belongs to ||| साइट की सामग्री का स्वामित्व इनके पास है:
+unless stated otherwise. ||| जब तक अन्यथा न कहा गया हो।
+Working draft - finalise with counsel (governing law, liability and dispute terms). ||| कार्यशील मसौदा - वकील के साथ अंतिम रूप दें (लागू कानून, दायित्व और विवाद की शर्तें)।
+Cookie & Tracking Notice ||| कुकी और ट्रैकिंग सूचना
+Essential cookie ||| ज़रूरी कुकी
+A session cookie ("techpro_sid") keeps forms secure (CSRF protection) and, for staff, keeps them signed in. It is deleted when you close your browser. ||| एक सेशन कुकी ("techpro_sid") फ़ॉर्म को सुरक्षित रखती है (CSRF सुरक्षा) और स्टाफ़ को साइन इन रखती है। ब्राउज़र बंद करने पर यह हट जाती है।
+Consent preference ||| सहमति की पसंद
+Your accept/decline choice is stored in your browser (local storage). ||| आपका स्वीकार/अस्वीकार का चुनाव आपके ब्राउज़र (लोकल स्टोरेज) में सहेजा जाता है।
+Analytics events ||| एनालिटिक्स इवेंट
+If you accept, we record anonymous first-party events such as button clicks and demo starts. They contain no personal data and no third-party trackers are loaded. Declining has no effect on site features. ||| यदि आप स्वीकार करते हैं, तो हम बटन क्लिक और डेमो शुरू करने जैसे गुमनाम फ़र्स्ट-पार्टी इवेंट दर्ज करते हैं। इनमें कोई व्यक्तिगत डेटा नहीं होता और कोई थर्ड-पार्टी ट्रैकर लोड नहीं होता। अस्वीकार करने से साइट की सुविधाओं पर कोई असर नहीं पड़ता।
+Data Processing Information ||| डेटा प्रोसेसिंग की जानकारी
+Roles ||| भूमिकाएँ
+For website enquiries we act as the controller of your details. For client projects, roles and responsibilities are set out in the project agreement. ||| वेबसाइट पूछताछ के लिए हम आपकी जानकारी के कंट्रोलर होते हैं। क्लाइंट प्रोजेक्ट के लिए भूमिकाएँ और ज़िम्मेदारियाँ प्रोजेक्ट अनुबंध में तय होती हैं।
+AI providers ||| AI प्रोवाइडर
+Before any provider is used for client data we review its data-processing terms, retention, data residency, training-use settings and sub-processors. Demo, production and client environments use separate credentials. ||| क्लाइंट डेटा के लिए किसी भी प्रोवाइडर का उपयोग करने से पहले हम उसकी डेटा-प्रोसेसिंग शर्तें, रिटेंशन, डेटा रेज़िडेंसी, ट्रेनिंग-उपयोग सेटिंग और सब-प्रोसेसर की समीक्षा करते हैं। डेमो, प्रोडक्शन और क्लाइंट एनवायरनमेंट के क्रेडेंशियल अलग होते हैं।
+Safeguards ||| सुरक्षा उपाय
+Encryption in transit, role-based access, audit logs, minimised and redacted logging, retention and deletion procedures, and incident escalation. ||| ट्रांज़िट में एन्क्रिप्शन, भूमिका-आधारित एक्सेस, ऑडिट लॉग, न्यूनतम और संपादित लॉगिंग, रिटेंशन व डिलीशन प्रक्रियाएँ, और घटना एस्केलेशन।
+Working draft - complete the processor list, retention periods and cross-border transfer details with counsel. ||| कार्यशील मसौदा - प्रोसेसर सूची, रिटेंशन अवधि और सीमा-पार स्थानांतरण का विवरण वकील के साथ पूरा करें।
+How we work ||| हम कैसे काम करते हैं
+Outcome first. ||| पहले नतीजा।
+We start with the business problem and a baseline, not the technology. ||| हम तकनीक से नहीं, बिज़नेस समस्या और बेसलाइन से शुरू करते हैं।
+Honest about limits. ||| सीमाओं के बारे में ईमानदार।
+AI can be wrong. We design for review, fallbacks and handoff. ||| AI गलत हो सकता है। हम समीक्षा, फ़ॉलबैक और हैंडऑफ़ के लिए डिज़ाइन करते हैं।
+Secure by default. ||| डिफ़ॉल्ट रूप से सुरक्षित।
+Provider keys stay server-side; access is least-privilege and logged. ||| प्रोवाइडर की कुंजियाँ सर्वर-साइड रहती हैं; एक्सेस न्यूनतम अधिकार वाला और लॉग किया हुआ होता है।
+Reusable foundations. ||| दोबारा उपयोग योग्य बुनियाद।
+A common AI gateway, integrations and admin controls keep projects fast and maintainable. ||| साझा AI गेटवे, इंटीग्रेशन और एडमिन नियंत्रण प्रोजेक्ट को तेज़ और रखरखाव-योग्य रखते हैं।
+Get in touch ||| संपर्क में रहें
+Email ||| ईमेल करें
+send an enquiry ||| पूछताछ भेजें
+AI solutions for business ||| बिज़नेस के लिए AI समाधान
+Each solution below states who it is for, what is delivered, what it integrates with and where its limits are. Status shows how we offer it today. ||| नीचे हर समाधान बताता है कि वह किसके लिए है, क्या मिलता है, किससे जुड़ता है और उसकी सीमाएँ क्या हैं। स्टेटस बताता है कि हम इसे आज किस रूप में देते हैं।
+We do not advertise a capability as a ready product until it has a tested delivery process. "Scoped" offers begin with a pilot or paid discovery. ||| जब तक किसी क्षमता की डिलीवरी प्रक्रिया परखी न जाए, हम उसे तैयार प्रोडक्ट के रूप में प्रचारित नहीं करते। "Scoped" ऑफ़र पायलट या सशुल्क डिस्कवरी से शुरू होते हैं।
+Scoped ||| स्कोप्ड
+Example workflow ||| उदाहरण वर्कफ़्लो
+Typical use cases ||| सामान्य उपयोग के मामले
+Guardrails ||| सुरक्षा सीमाएँ
+Services involved ||| शामिल सेवाएँ
+Pick a sample enquiry and watch it move through a typical automation. Everything runs in your browser with sandbox data - no real messages are sent. ||| एक सैंपल पूछताछ चुनें और देखें कि वह एक सामान्य ऑटोमेशन से कैसे गुज़रती है। सब कुछ आपके ब्राउज़र में सैंडबॉक्स डेटा से चलता है - कोई असली संदेश नहीं भेजा जाता।
+SANDBOX ||| सैंडबॉक्स
+- illustrative only. Real classification is configured and tested against your data. ||| - केवल उदाहरण के लिए। असली वर्गीकरण आपके डेटा पर कॉन्फ़िगर और टेस्ट किया जाता है।
+SAMPLE 1 ||| सैंपल 1
+SAMPLE 2 ||| सैंपल 2
+SAMPLE 3 ||| सैंपल 3
+"Hi, I want to visit a 2BHK this weekend. Budget around 80 lakh." ||| "नमस्ते, मैं इस वीकेंड 2BHK देखने आना चाहता हूँ। बजट लगभग 80 लाख है।"
+"Please send a quotation for 200 units of part #A-114." ||| "कृपया पार्ट #A-114 की 200 यूनिट का कोटेशन भेजें।"
+"My refund hasn't arrived and I'm very unhappy." ||| "मेरा रिफ़ंड नहीं आया और मैं बहुत नाराज़ हूँ।"
+Hi, I want to visit a 2BHK this weekend. Budget around 80 lakh. ||| नमस्ते, मैं इस वीकेंड 2BHK देखने आना चाहता हूँ। बजट लगभग 80 लाख है।
+Please send a quotation for 200 units of part #A-114. ||| कृपया पार्ट #A-114 की 200 यूनिट का कोटेशन भेजें।
+My refund hasn't arrived and I'm very unhappy. ||| मेरा रिफ़ंड नहीं आया और मैं बहुत नाराज़ हूँ।
+Want this wired to your CRM and channels? ||| क्या आप इसे अपने CRM और चैनलों से जोड़ना चाहते हैं?
+TechPro IT Solutions ||| TechPro IT Solutions
+Your Trusted Technology Partner ||| आपका भरोसेमंद टेक्नोलॉजी पार्टनर
+A practical technology partner for AI, automation and web. ||| AI, ऑटोमेशन और वेब के लिए एक व्यावहारिक टेक्नोलॉजी पार्टनर।
+Discover ||| खोज
+We map your current process, volumes, channels and pain points. ||| हम आपकी मौजूदा प्रक्रिया, वॉल्यूम, चैनल और परेशानियों का नक्शा बनाते हैं।
+Scope ||| स्कोप
+Agreed deliverables, integrations, exclusions, third-party costs and success measures. ||| तय डिलीवरेबल, इंटीग्रेशन, बाहर की चीज़ें, थर्ड-पार्टी लागत और सफलता के पैमाने।
+Build ||| निर्माण
+Iterative build on your approved content and data, with demo and staging environments. ||| आपके स्वीकृत कंटेंट और डेटा पर चरणबद्ध निर्माण, डेमो और स्टेजिंग एनवायरनमेंट के साथ।
+Integrate ||| इंटीग्रेट
+Connect to your CRM, WhatsApp, email, calendar or internal tools with narrow, logged permissions. ||| आपके CRM, WhatsApp, ईमेल, कैलेंडर या आंतरिक टूल से सीमित, लॉग की गई अनुमतियों के साथ जोड़ना।
+Test ||| परीक्षण
+Functional, security, prompt-injection and fallback testing before anything goes live. ||| कुछ भी लाइव होने से पहले फ़ंक्शनल, सुरक्षा, प्रॉम्प्ट-इंजेक्शन और फ़ॉलबैक परीक्षण।
+Deploy ||| डिप्लॉय
+Staged rollout with monitoring, quotas and a clear human-handoff path. ||| मॉनिटरिंग, कोटा और साफ़ मानवीय-हैंडऑफ़ रास्ते के साथ चरणबद्ध रोलआउट।
+Support ||| सपोर्ट
+Monitoring, tuning, usage reports and maintenance under a support plan. ||| सपोर्ट प्लान के तहत मॉनिटरिंग, ट्यूनिंग, उपयोग रिपोर्ट और रखरखाव।
+Not sure yet - advise me ||| अभी पक्का नहीं - मुझे सलाह दें
+Provide approved source content (FAQs, price lists, policies) and a named content owner. ||| स्वीकृत स्रोत सामग्री (FAQ, मूल्य सूची, नीतियाँ) और एक नामित कंटेंट ओनर उपलब्ध कराएँ।
+Give timely access to the systems we integrate with (CRM, WhatsApp Business account, calendar, etc.). ||| जिन सिस्टम से हम जुड़ते हैं (CRM, WhatsApp Business अकाउंट, कैलेंडर आदि) उनका समय पर एक्सेस दें।
+Nominate a person to review conversations/outputs during pilot and sign off before go-live. ||| पायलट के दौरान बातचीत/आउटपुट की समीक्षा और गो-लाइव से पहले मंज़ूरी के लिए एक व्यक्ति नामित करें।
+Priced per scope: setup plus monthly support and usage. We publish no fixed price until your volumes, integrations and support needs are known - request a scoped quote. ||| कीमत स्कोप के अनुसार: सेटअप के साथ मासिक सपोर्ट और उपयोग। जब तक आपके वॉल्यूम, इंटीग्रेशन और सपोर्ट की ज़रूरतें पता न हों, हम कोई तय कीमत नहीं बताते - स्कोप्ड कोट माँगें।
+AI Chatbot Development ||| AI चैटबॉट डेवलपमेंट
+Launch offer ||| लॉन्च ऑफ़र
+AI chatbots that answer customers from your own content and hand over to your team ||| AI चैटबॉट जो आपके अपने कंटेंट से ग्राहकों को जवाब दें और ज़रूरत पर आपकी टीम को सौंप दें
+Website and knowledge-base assistants that answer from approved content, capture leads and escalate to a human. ||| वेबसाइट और नॉलेज-बेस असिस्टेंट जो स्वीकृत कंटेंट से जवाब देते हैं, लीड कैप्चर करते हैं और इंसान तक पहुँचाते हैं।
+Businesses that lose enquiries to slow replies or repeat the same answers daily - clinics, real-estate agents, schools, distributors, retailers and service firms. ||| ऐसे व्यवसाय जो धीमे जवाब से पूछताछ खो देते हैं या रोज़ वही जवाब दोहराते हैं - क्लिनिक, रियल-एस्टेट एजेंट, स्कूल, वितरक, रिटेलर और सर्विस कंपनियाँ।
+Visitors leave when nobody answers after hours, and staff spend hours on questions already answered on the website or in PDFs. ||| ऑफ़िस समय के बाद कोई जवाब न मिलने पर विज़िटर चले जाते हैं, और स्टाफ़ उन सवालों में घंटों लगाता है जिनके जवाब वेबसाइट या PDF में पहले से हैं।
+Answer product, pricing-policy, timing and eligibility questions from your approved FAQ and documents, with source references. ||| आपके स्वीकृत FAQ और दस्तावेज़ों से उत्पाद, मूल्य-नीति, समय और पात्रता के सवालों के जवाब, स्रोत संदर्भ सहित।
+Collect name, need and contact details, then create a lead in your CRM. ||| नाम, ज़रूरत और संपर्क विवरण लें, फिर आपके CRM में लीड बनाएँ।
+Offer multilingual answers (for example English and Hindi) where your content is available in those languages. ||| जहाँ आपका कंटेंट उपलब्ध हो वहाँ बहुभाषी जवाब दें (जैसे अंग्रेज़ी और हिंदी)।
+Hand the conversation to a person with the full transcript when confidence is low or the visitor asks. ||| भरोसा कम होने या विज़िटर के कहने पर पूरी बातचीत के साथ किसी व्यक्ति को सौंपें।
+Retrieval over your documents (RAG) with citations ||| आपके दस्तावेज़ों पर रिट्रीवल (RAG), उद्धरण सहित
+Says "I don't know" and offers handoff when evidence is missing ||| प्रमाण न होने पर "मुझे नहीं पता" कहता है और हैंडऑफ़ देता है
+Lead capture and CRM sync ||| लीड कैप्चर और CRM सिंक
+Conversation analytics and unanswered-question reports ||| बातचीत एनालिटिक्स और अनुत्तरित-सवाल रिपोर्ट
+Daily usage quotas and spend caps ||| दैनिक उपयोग कोटा और खर्च की सीमा
+Admin view of conversations and AI cost ||| बातचीत और AI लागत का एडमिन व्यू
+Website embed ||| वेबसाइट एम्बेड
+Zoho CRM / HubSpot / webhook ||| Zoho CRM / HubSpot / वेबहुक
+Email notifications ||| ईमेल सूचनाएँ
+WhatsApp (as a separate channel) ||| WhatsApp (अलग चैनल के रूप में)
+Calendar booking ||| कैलेंडर बुकिंग
+Provider keys stay server-side. Retrieval is limited to your own content and tenant. Uploaded documents and web content are treated as untrusted and tested for prompt injection. Prompts are minimised and redacted in logs. ||| प्रोवाइडर की कुंजियाँ सर्वर-साइड रहती हैं। रिट्रीवल आपके अपने कंटेंट और टेनेंट तक सीमित है। अपलोड किए दस्तावेज़ और वेब कंटेंट अविश्वसनीय माने जाते हैं और प्रॉम्प्ट इंजेक्शन के लिए परखे जाते हैं। लॉग में प्रॉम्प्ट न्यूनतम और संपादित रखे जाते हैं।
+The assistant answers only from supplied content. It can be wrong or incomplete, so we configure fallbacks, review samples with you and never present it as 100% accurate or as a replacement for professional advice. ||| असिस्टेंट केवल दिए गए कंटेंट से जवाब देता है। वह गलत या अधूरा हो सकता है, इसलिए हम फ़ॉलबैक सेट करते हैं, आपके साथ सैंपल की समीक्षा करते हैं और इसे कभी 100% सटीक या पेशेवर सलाह का विकल्प नहीं बताते।
+Will the chatbot make things up? ||| क्या चैटबॉट मनगढ़ंत बातें कहेगा?
+Language models can produce incorrect text. We reduce this by answering only from retrieved content, showing sources, refusing when evidence is missing and testing with your real questions. No system is error-free, so we also set up human handoff. ||| भाषा मॉडल गलत टेक्स्ट बना सकते हैं। हम इसे घटाने के लिए केवल रिट्रीव किए कंटेंट से जवाब देते हैं, स्रोत दिखाते हैं, प्रमाण न होने पर मना कर देते हैं और आपके असली सवालों से परीक्षण करते हैं। कोई भी सिस्टम त्रुटिरहित नहीं है, इसलिए हम मानवीय हैंडऑफ़ भी रखते हैं।
+What content do you need from us? ||| आपको हमसे कौन-सा कंटेंट चाहिए?
+FAQs, brochures, price/policy documents and any approved web pages. We help structure them and agree who keeps them up to date. ||| FAQ, ब्रोशर, मूल्य/नीति दस्तावेज़ और कोई भी स्वीकृत वेब पेज। हम उन्हें व्यवस्थित करने में मदद करते हैं और तय करते हैं कि उन्हें अपडेट कौन रखेगा।
+Get a Custom Quote ||| कस्टम कोट पाएँ
+WhatsApp AI Automation ||| WhatsApp AI ऑटोमेशन
+WhatsApp enquiry automation with approved templates, opt-in tracking and CRM sync ||| स्वीकृत टेम्पलेट, ऑप्ट-इन ट्रैकिंग और CRM सिंक के साथ WhatsApp पूछताछ ऑटोमेशन
+WhatsApp Business Platform flows that capture enquiries, send approved updates and keep your CRM current. ||| WhatsApp Business Platform फ़्लो जो पूछताछ कैप्चर करते हैं, स्वीकृत अपडेट भेजते हैं और आपका CRM अप-टू-डेट रखते हैं।
+Businesses whose customers already message on WhatsApp - appointments, orders, admissions, property and service enquiries. ||| ऐसे व्यवसाय जिनके ग्राहक पहले से WhatsApp पर संदेश भेजते हैं - अपॉइंटमेंट, ऑर्डर, एडमिशन, प्रॉपर्टी और सर्विस पूछताछ।
+Enquiries arrive on personal phones, replies are inconsistent, and nothing reaches the CRM. ||| पूछताछ निजी फ़ोन पर आती है, जवाब एक-से नहीं होते, और कुछ भी CRM तक नहीं पहुँचता।
+Greet new enquiries, ask qualifying questions and create a lead with the conversation attached. ||| नई पूछताछ का स्वागत करें, योग्यता के सवाल पूछें और बातचीत संलग्न करके लीड बनाएँ।
+Send appointment or order updates through pre-approved templates. ||| पहले से स्वीकृत टेम्पलेट से अपॉइंटमेंट या ऑर्डर अपडेट भेजें।
+Route to the right team member with SLA reminders. ||| SLA रिमाइंडर के साथ सही टीम सदस्य तक रूट करें।
+Record opt-in and process opt-out requests. ||| ऑप्ट-इन दर्ज करें और ऑप्ट-आउट अनुरोध प्रोसेस करें।
+WhatsApp Business Platform integration ||| WhatsApp Business Platform इंटीग्रेशन
+Enquiry and FAQ flows ||| पूछताछ और FAQ फ़्लो
+Approved message templates ||| स्वीकृत संदेश टेम्पलेट
+Opt-in / opt-out handling ||| ऑप्ट-इन / ऑप्ट-आउट प्रबंधन
+CRM sync and lead routing ||| CRM सिंक और लीड रूटिंग
+Webhook retries and message audit log ||| वेबहुक रीट्राई और संदेश ऑडिट लॉग
+WhatsApp Business Platform (Meta or a Business Solution Provider) ||| WhatsApp Business Platform (Meta या कोई Business Solution Provider)
+Zoho CRM / HubSpot ||| Zoho CRM / HubSpot
+Calendar / booking tools ||| कैलेंडर / बुकिंग टूल
+Messages are only sent to numbers with recorded opt-in and only with approved templates or inside the permitted service window. Message IDs are logged. Credentials are stored server-side per client. ||| संदेश केवल उन नंबरों को भेजे जाते हैं जिनका ऑप्ट-इन दर्ज है, और केवल स्वीकृत टेम्पलेट या अनुमत सर्विस विंडो के भीतर। संदेश ID लॉग होते हैं। क्रेडेंशियल हर क्लाइंट के लिए सर्वर-साइड रखे जाते हैं।
+Template approval is controlled by Meta and can take time. Per-conversation or per-message charges from Meta/BSPs are separate from our fees and depend on volume and category. ||| टेम्पलेट की मंज़ूरी Meta के हाथ में है और इसमें समय लग सकता है। Meta/BSP के प्रति-बातचीत या प्रति-संदेश शुल्क हमारी फ़ीस से अलग हैं और वॉल्यूम व श्रेणी पर निर्भर करते हैं।
+Do you need our WhatsApp Business account? ||| क्या आपको हमारा WhatsApp Business अकाउंट चाहिए?
+Yes. We help you set up or connect a WhatsApp Business Platform account; you stay the owner of the account and number. ||| हाँ। हम WhatsApp Business Platform अकाउंट सेट करने या जोड़ने में मदद करते हैं; अकाउंट और नंबर के मालिक आप ही रहते हैं।
+Can the bot send bulk promotions? ||| क्या बॉट थोक प्रमोशन भेज सकता है?
+We do not build spam-style bulk sending. Business-initiated messages must use approved templates, to opted-in contacts, for the declared purpose. ||| हम स्पैम-शैली की थोक मैसेजिंग नहीं बनाते। व्यवसाय द्वारा शुरू किए गए संदेश स्वीकृत टेम्पलेट से, ऑप्ट-इन किए संपर्कों को, घोषित उद्देश्य के लिए ही होने चाहिए।
+AI Voice Agents / Virtual Receptionist ||| AI वॉइस एजेंट / वर्चुअल रिसेप्शनिस्ट
+Scoped pilot ||| स्कोप्ड पायलट
+AI voice receptionist pilots for call answering, booking and call summaries ||| कॉल उठाने, बुकिंग और कॉल सारांश के लिए AI वॉइस रिसेप्शनिस्ट पायलट
+Inbound call answering, appointment booking and enquiry qualification, delivered as a scoped pilot with human handoff. ||| इनबाउंड कॉल उठाना, अपॉइंटमेंट बुकिंग और पूछताछ की योग्यता जाँच, मानवीय हैंडऑफ़ के साथ स्कोप्ड पायलट के रूप में।
+Businesses missing calls or paying for reception cover for routine questions - clinics (administrative only), salons, service companies, schools. ||| ऐसे व्यवसाय जिनकी कॉल छूट जाती हैं या जो रोज़मर्रा के सवालों के लिए रिसेप्शन पर खर्च करते हैं - क्लिनिक (केवल प्रशासनिक), सैलून, सर्विस कंपनियाँ, स्कूल।
+Missed calls are missed revenue, but staff cannot answer every call while serving customers. ||| छूटी कॉल यानी छूटी कमाई, लेकिन ग्राहकों की सेवा करते हुए स्टाफ़ हर कॉल नहीं उठा सकता।
+Answer common questions and take messages out of hours. ||| आम सवालों के जवाब दें और ऑफ़िस समय के बाद संदेश लें।
+Book appointments into your calendar after reading back and confirming details. ||| विवरण दोहराकर पुष्टि करने के बाद आपके कैलेंडर में अपॉइंटमेंट बुक करें।
+Qualify enquiries and send a written call summary to your team. ||| पूछताछ की योग्यता जाँचें और टीम को लिखित कॉल सारांश भेजें।
+Transfer to a person when the caller asks or the system is unsure. ||| कॉलर के कहने पर या सिस्टम के अनिश्चित होने पर किसी व्यक्ति को ट्रांसफ़र करें।
+Inbound call handling ||| इनबाउंड कॉल प्रबंधन
+Appointment booking with confirmation ||| पुष्टि के साथ अपॉइंटमेंट बुकिंग
+Call summaries to email/CRM ||| ईमेल/CRM में कॉल सारांश
+Human transfer ||| मानवीय ट्रांसफ़र
+Per-minute usage reporting ||| प्रति-मिनट उपयोग रिपोर्टिंग
+Outbound calling only after governance review ||| आउटबाउंड कॉलिंग केवल गवर्नेंस समीक्षा के बाद
+Telephony provider (SIP / cloud telephony) ||| टेलीफ़ोनी प्रोवाइडर (SIP / क्लाउड टेलीफ़ोनी)
+Calendar ||| कैलेंडर
+Email / WhatsApp summaries ||| ईमेल / WhatsApp सारांश
+Call recording is off unless you require it and callers are told. Recording/transcript storage has a defined retention period. Outbound calls require consent and compliance review for your jurisdiction. ||| कॉल रिकॉर्डिंग बंद रहती है जब तक आप न चाहें और कॉलर को बताया न जाए। रिकॉर्डिंग/ट्रांसक्रिप्ट के भंडारण की एक तय अवधि होती है। आउटबाउंड कॉल के लिए आपके क्षेत्राधिकार के अनुसार सहमति और अनुपालन समीक्षा ज़रूरी है।
+Voice quality and accuracy depend on language, accents, line quality and latency. We recommend a limited pilot first. It does not give medical, legal or financial advice. ||| आवाज़ की गुणवत्ता और सटीकता भाषा, लहज़े, लाइन की गुणवत्ता और लेटेंसी पर निर्भर करती है। हम पहले सीमित पायलट की सलाह देते हैं। यह चिकित्सा, कानूनी या वित्तीय सलाह नहीं देता।
+Is this ready to buy off the shelf? ||| क्या यह सीधे खरीदने के लिए तैयार है?
+No - it is delivered as a scoped pilot so we can test telephony, languages, costs and compliance with your calls before wider rollout. ||| नहीं - यह स्कोप्ड पायलट के रूप में दिया जाता है ताकि व्यापक रोलआउट से पहले हम आपकी कॉल के साथ टेलीफ़ोनी, भाषाएँ, लागत और अनुपालन परख सकें।
+Can it make outbound sales calls? ||| क्या यह आउटबाउंड सेल्स कॉल कर सकता है?
+Only after a separate review of consent, do-not-disturb rules and call-time restrictions. We do not do unsolicited outbound calling. ||| केवल सहमति, डू-नॉट-डिस्टर्ब नियमों और कॉल-समय की पाबंदियों की अलग समीक्षा के बाद। हम बिन बुलाई आउटबाउंड कॉलिंग नहीं करते।
+AI Website Development ||| AI वेबसाइट डेवलपमेंट
+Business websites with an AI assistant, smart search and built-in lead capture ||| AI असिस्टेंट, स्मार्ट सर्च और इन-बिल्ट लीड कैप्चर वाली बिज़नेस वेबसाइट
+Fast, SEO-ready business websites with an AI assistant, smart search and CRM-connected forms. ||| तेज़, SEO-तैयार बिज़नेस वेबसाइट, AI असिस्टेंट, स्मार्ट सर्च और CRM से जुड़े फ़ॉर्म के साथ।
+Businesses that need a new or refreshed website that actually captures and routes enquiries. ||| ऐसे व्यवसाय जिन्हें नई या नए रूप वाली वेबसाइट चाहिए जो सचमुच पूछताछ कैप्चर करे और सही जगह पहुँचाए।
+Brochure sites look fine but visitors cannot find answers quickly and enquiries get lost. ||| ब्रोशर साइटें अच्छी दिखती हैं पर विज़िटर को जवाब जल्दी नहीं मिलते और पूछताछ खो जाती है।
+Smart site search that understands natural-language questions. ||| स्मार्ट साइट सर्च जो सामान्य भाषा के सवाल समझती है।
+An assistant that answers from your own pages and brochures. ||| एक असिस्टेंट जो आपके अपने पेज और ब्रोशर से जवाब देता है।
+Product or service recommendation based on a few questions. ||| कुछ सवालों के आधार पर प्रोडक्ट या सेवा की सिफ़ारिश।
+Lead forms feeding your CRM with source and UTM attribution. ||| लीड फ़ॉर्म जो स्रोत और UTM एट्रिब्यूशन के साथ आपके CRM को डेटा देते हैं।
+Responsive, accessible design ||| रिस्पॉन्सिव, सुलभ डिज़ाइन
+SEO foundations: metadata, sitemap, structured data ||| SEO की बुनियाद: मेटाडेटा, साइटमैप, स्ट्रक्चर्ड डेटा
+AI assistant and smart search ||| AI असिस्टेंट और स्मार्ट सर्च
+CRM-connected forms with consent capture ||| सहमति कैप्चर के साथ CRM से जुड़े फ़ॉर्म
+Multilingual content structure ||| बहुभाषी कंटेंट ढाँचा
+Analytics with consent-aware tracking ||| सहमति-जागरूक ट्रैकिंग के साथ एनालिटिक्स
+Google Analytics 4 / Search Console ||| Google Analytics 4 / Search Console
+Payment gateway or booking tool where scoped ||| जहाँ स्कोप में हो वहाँ पेमेंट गेटवे या बुकिंग टूल
+HTTPS, CSRF-protected forms, validated input, role-based CMS access and server-side AI keys. ||| HTTPS, CSRF-सुरक्षित फ़ॉर्म, सत्यापित इनपुट, भूमिका-आधारित CMS एक्सेस और सर्वर-साइड AI कुंजियाँ।
+We follow search best practice but do not guarantee rankings or traffic. Content quality and ownership are shared responsibilities. ||| हम सर्च की सर्वोत्तम प्रथाओं का पालन करते हैं पर रैंकिंग या ट्रैफ़िक की गारंटी नहीं देते। कंटेंट की गुणवत्ता और स्वामित्व साझा ज़िम्मेदारी है।
+Do you guarantee Google rankings? ||| क्या आप Google रैंकिंग की गारंटी देते हैं?
+No. We build the technical and content foundations and measure qualified leads, but nobody can guarantee rankings. ||| नहीं। हम तकनीकी और कंटेंट की बुनियाद बनाते हैं और योग्य लीड मापते हैं, पर रैंकिंग की गारंटी कोई नहीं दे सकता।
+Who owns the website? ||| वेबसाइट का मालिक कौन है?
+You do. Ownership of code, content and accounts is transferred on handover as stated in the proposal. ||| आप। कोड, कंटेंट और अकाउंट का स्वामित्व प्रस्ताव के अनुसार हैंडओवर पर आपको सौंप दिया जाता है।
+AI Business Process Automation ||| AI बिज़नेस प्रोसेस ऑटोमेशन
+Workflow automation that routes leads, documents and approvals with a human in the loop ||| वर्कफ़्लो ऑटोमेशन जो इंसान को शामिल रखते हुए लीड, दस्तावेज़ और मंज़ूरियाँ रूट करता है
+Lead routing, email and document workflows, quotation intake and approvals using n8n or custom orchestration. ||| n8n या कस्टम ऑर्केस्ट्रेशन से लीड रूटिंग, ईमेल व दस्तावेज़ वर्कफ़्लो, कोटेशन इनटेक और मंज़ूरियाँ।
+Teams re-typing data between email, spreadsheets and CRM, or chasing approvals manually. ||| ऐसी टीमें जो ईमेल, स्प्रेडशीट और CRM के बीच डेटा दोबारा टाइप करती हैं या हाथ से मंज़ूरियों के पीछे भागती हैं।
+Repetitive hand-offs cause delays and errors, and nobody has a clear view of where a request is stuck. ||| बार-बार के हैंड-ऑफ़ से देरी और गलतियाँ होती हैं, और किसी को साफ़ नहीं दिखता कि अनुरोध कहाँ अटका है।
+Classify incoming enquiry emails and route them to the right owner. ||| आने वाले पूछताछ ईमेल को वर्गीकृत करें और सही ज़िम्मेदार तक पहुँचाएँ।
+Quotation request intake: extract details, draft a quote, wait for approval. ||| कोटेशन अनुरोध इनटेक: विवरण निकालें, कोट का मसौदा बनाएँ, मंज़ूरी का इंतज़ार करें।
+Create CRM records and tasks from forms, WhatsApp or email. ||| फ़ॉर्म, WhatsApp या ईमेल से CRM रिकॉर्ड और टास्क बनाएँ।
+Send reminders when an approval or follow-up is overdue. ||| मंज़ूरी या फ़ॉलो-अप में देरी होने पर रिमाइंडर भेजें।
+n8n or custom orchestration ||| n8n या कस्टम ऑर्केस्ट्रेशन
+AI classification and extraction with schema validation ||| स्कीमा सत्यापन के साथ AI वर्गीकरण और एक्सट्रैक्शन
+Approval steps before consequential actions ||| अहम कार्रवाइयों से पहले मंज़ूरी के चरण
+Notifications and reminders ||| सूचनाएँ और रिमाइंडर
+Error handling, retries and audit trail ||| त्रुटि प्रबंधन, रीट्राई और ऑडिट ट्रेल
+Google Workspace / Microsoft 365 ||| Google Workspace / Microsoft 365
+Accounting or ERP via API where available ||| जहाँ उपलब्ध हो वहाँ API से अकाउंटिंग या ERP
+Slack / WhatsApp notifications ||| Slack / WhatsApp सूचनाएँ
+Each workflow uses narrow credentials. Actions with external effect (sending emails, updating records) require approval or are restricted to validated fields, and every run is logged. ||| हर वर्कफ़्लो सीमित क्रेडेंशियल का उपयोग करता है। बाहरी असर वाली कार्रवाइयों (ईमेल भेजना, रिकॉर्ड अपडेट) के लिए मंज़ूरी चाहिए या वे सत्यापित फ़ील्ड तक सीमित हैं, और हर रन लॉग होता है।
+Automation quality depends on how consistent your process is. Exceptions go to a review queue rather than being guessed. ||| ऑटोमेशन की गुणवत्ता इस पर निर्भर है कि आपकी प्रक्रिया कितनी एकरूप है। अपवाद अंदाज़े से नहीं, समीक्षा कतार में जाते हैं।
+Which processes are a good first candidate? ||| कौन-सी प्रक्रियाएँ पहली शुरुआत के लिए अच्छी हैं?
+High-volume, rule-based and low-risk: lead routing, intake forms, status notifications. We avoid starting with irreversible financial or legal actions. ||| अधिक वॉल्यूम, नियम-आधारित और कम जोखिम वाली: लीड रूटिंग, इनटेक फ़ॉर्म, स्टेटस सूचनाएँ। हम अपरिवर्तनीय वित्तीय या कानूनी कार्रवाइयों से शुरू नहीं करते।
+n8n or custom? ||| n8n या कस्टम?
+n8n is usually faster to deliver and easier for your team to inspect. We use custom code where performance, security or complexity requires it. ||| n8n आमतौर पर जल्दी डिलीवर होता है और आपकी टीम के लिए जाँचना आसान है। जहाँ प्रदर्शन, सुरक्षा या जटिलता की ज़रूरत हो वहाँ हम कस्टम कोड उपयोग करते हैं।
+AI CRM & Sales Automation ||| AI CRM और सेल्स ऑटोमेशन
+AI-assisted CRM workflows: lead summaries, scoring suggestions and follow-up prompts ||| AI-सहायता वाले CRM वर्कफ़्लो: लीड सारांश, स्कोरिंग सुझाव और फ़ॉलो-अप संकेत
+Lead summaries, assisted scoring, follow-up suggestions and proposal drafting inside the CRM you already use. ||| आपके मौजूदा CRM के भीतर लीड सारांश, सहायक स्कोरिंग, फ़ॉलो-अप सुझाव और प्रस्ताव का मसौदा।
+Sales teams on Zoho CRM, HubSpot or similar that want consistent follow-up and cleaner pipeline data. ||| Zoho CRM, HubSpot या ऐसे ही टूल पर काम करने वाली सेल्स टीमें जो एकरूप फ़ॉलो-अप और साफ़ पाइपलाइन डेटा चाहती हैं।
+Leads go cold because follow-up is inconsistent and notes are scattered. ||| लीड ठंडी पड़ जाती हैं क्योंकि फ़ॉलो-अप अनियमित है और नोट्स बिखरे हैं।
+Summarise a lead's enquiry and history into a few lines for the owner. ||| लीड की पूछताछ और इतिहास को मालिक के लिए कुछ पंक्तियों में सारांशित करें।
+Suggest priority and next action for human review. ||| मानवीय समीक्षा के लिए प्राथमिकता और अगली कार्रवाई सुझाएँ।
+Draft follow-up emails and proposals for approval - never auto-sent. ||| मंज़ूरी के लिए फ़ॉलो-अप ईमेल और प्रस्ताव का मसौदा बनाएँ - कभी अपने-आप नहीं भेजे जाते।
+Summarise sales call notes and update fields after confirmation. ||| सेल्स कॉल नोट्स का सारांश बनाएँ और पुष्टि के बाद फ़ील्ड अपडेट करें।
+Lead summaries ||| लीड सारांश
+Assisted scoring (explainable, reviewable) ||| सहायक स्कोरिंग (समझाने योग्य, समीक्षा योग्य)
+Follow-up reminders and SLA alerts ||| फ़ॉलो-अप रिमाइंडर और SLA अलर्ट
+Proposal drafting ||| प्रस्ताव का मसौदा
+Pipeline reporting ||| पाइपलाइन रिपोर्टिंग
+Zoho CRM ||| Zoho CRM
+Call-recording tools where permitted ||| जहाँ अनुमति हो वहाँ कॉल-रिकॉर्डिंग टूल
+AI can read only the fields needed and can write only to restricted fields. Old and new values are audit-logged. Outbound messages are drafted, not sent, until a person approves. ||| AI केवल ज़रूरी फ़ील्ड पढ़ सकता है और केवल सीमित फ़ील्ड में लिख सकता है। पुराने और नए मान ऑडिट-लॉग होते हैं। आउटबाउंड संदेश तब तक केवल ड्राफ़्ट रहते हैं जब तक कोई व्यक्ति मंज़ूर न करे।
+Scores and suggestions are decision support, not decisions. We integrate with an existing CRM rather than building a replacement. ||| स्कोर और सुझाव निर्णय में सहायता हैं, निर्णय नहीं। हम नया CRM बनाने के बजाय मौजूदा CRM से जुड़ते हैं।
+Do you build a new CRM? ||| क्या आप नया CRM बनाते हैं?
+Generally no. We integrate with Zoho CRM or HubSpot (or your current tool) so you keep a mature system of record. ||| आम तौर पर नहीं। हम Zoho CRM या HubSpot (या आपके मौजूदा टूल) से जुड़ते हैं ताकि आपके पास एक परिपक्व रिकॉर्ड सिस्टम बना रहे।
+Will it email customers automatically? ||| क्या यह ग्राहकों को अपने-आप ईमेल करेगा?
+Not without your approval. Drafts are reviewed by your team before anything is sent. ||| आपकी मंज़ूरी के बिना नहीं। कुछ भी भेजने से पहले आपकी टीम ड्राफ़्ट की समीक्षा करती है।
+AI Document Processing ||| AI डॉक्यूमेंट प्रोसेसिंग
+Scoped project ||| स्कोप्ड प्रोजेक्ट
+Document AI for extraction, classification and PDF Q&A with a human review queue ||| एक्सट्रैक्शन, वर्गीकरण और PDF Q&A के लिए डॉक्यूमेंट AI, मानवीय समीक्षा कतार के साथ
+OCR, invoice and PO extraction, document classification and PDF Q&A with a review queue. ||| OCR, इनवॉइस व PO एक्सट्रैक्शन, दस्तावेज़ वर्गीकरण और PDF Q&A, समीक्षा कतार के साथ।
+Finance, operations and admin teams processing invoices, purchase orders, forms or contracts by hand. ||| फ़ाइनेंस, ऑपरेशन्स और एडमिन टीमें जो इनवॉइस, परचेज़ ऑर्डर, फ़ॉर्म या अनुबंध हाथ से प्रोसेस करती हैं।
+Re-typing data from PDFs and scans is slow, error-prone and hard to audit. ||| PDF और स्कैन से डेटा दोबारा टाइप करना धीमा, गलतियों भरा और ऑडिट करने में कठिन है।
+Extract supplier, date, line items and totals from invoices into a structured export. ||| इनवॉइस से सप्लायर, तारीख, आइटम और कुल रकम निकालकर व्यवस्थित एक्सपोर्ट बनाएँ।
+Classify incoming documents and route them. ||| आने वाले दस्तावेज़ वर्गीकृत करें और उन्हें रूट करें।
+Ask questions of a long PDF and get answers with page references. ||| लंबे PDF से सवाल पूछें और पेज संदर्भ सहित जवाब पाएँ।
+Send low-confidence fields to a human review queue. ||| कम भरोसे वाले फ़ील्ड मानवीय समीक्षा कतार में भेजें।
+OCR and layout-aware extraction ||| OCR और लेआउट-जागरूक एक्सट्रैक्शन
+Schema-validated output (CSV/JSON/API) ||| स्कीमा-सत्यापित आउटपुट (CSV/JSON/API)
+Confidence scores and review queue ||| कॉन्फ़िडेंस स्कोर और समीक्षा कतार
+Document classification ||| दस्तावेज़ वर्गीकरण
+PDF Q&A with page citations ||| पेज उद्धरण के साथ PDF Q&A
+Retention and deletion controls ||| रिटेंशन और डिलीशन नियंत्रण
+Accounting / ERP via API or export ||| API या एक्सपोर्ट से अकाउंटिंग / ERP
+Cloud storage ||| क्लाउड स्टोरेज
+Email inbox ||| ईमेल इनबॉक्स
+Files are stored privately, scanned and deleted per the agreed retention period. Extracted values are validated before being passed downstream. ||| फ़ाइलें निजी तौर पर रखी जाती हैं, स्कैन होती हैं और तय रिटेंशन अवधि के अनुसार हटाई जाती हैं। निकाले गए मान आगे भेजने से पहले सत्यापित होते हैं।
+Accuracy varies with scan quality and document layout. We measure accuracy on your samples during discovery and design for human review. ||| सटीकता स्कैन की गुणवत्ता और दस्तावेज़ के लेआउट पर निर्भर करती है। हम डिस्कवरी के दौरान आपके सैंपल पर सटीकता मापते हैं और मानवीय समीक्षा के लिए डिज़ाइन करते हैं।
+What accuracy can we expect? ||| हम कितनी सटीकता की उम्मीद कर सकते हैं?
+It depends on your documents. We test on a representative sample and report field-level results before committing to a scope. ||| यह आपके दस्तावेज़ों पर निर्भर है। स्कोप तय करने से पहले हम प्रतिनिधि सैंपल पर परीक्षण करते हैं और फ़ील्ड-स्तर के नतीजे बताते हैं।
+Where are documents stored? ||| दस्तावेज़ कहाँ संग्रहीत होते हैं?
+In private storage with access controls and a retention policy agreed with you, with provider data-handling terms reviewed before use. ||| एक्सेस नियंत्रण और आपसे तय रिटेंशन नीति वाले निजी स्टोरेज में, उपयोग से पहले प्रोवाइडर की डेटा-हैंडलिंग शर्तों की समीक्षा के साथ।
+Custom AI Agent Development ||| कस्टम AI एजेंट डेवलपमेंट
+Custom AI agents with narrow, permissioned tools and mandatory human approval ||| सीमित, अनुमति-आधारित टूल और अनिवार्य मानवीय मंज़ूरी वाले कस्टम AI एजेंट
+Purpose-built agents that use a small set of authenticated, logged tools - scoped project by project. ||| उद्देश्य-विशेष एजेंट जो कुछ प्रमाणित, लॉग किए गए टूल उपयोग करते हैं - हर प्रोजेक्ट के अनुसार स्कोप।
+Organisations with a specific workflow that off-the-shelf tools do not cover and the appetite for a paid discovery phase. ||| ऐसे संगठन जिनका विशिष्ट वर्कफ़्लो तैयार टूल से पूरा नहीं होता और जो सशुल्क डिस्कवरी चरण के लिए तैयार हैं।
+Generic assistants cannot safely act inside your systems. ||| सामान्य असिस्टेंट आपके सिस्टम के भीतर सुरक्षित रूप से कार्रवाई नहीं कर सकते।
+An agent that checks availability and books appointments after user confirmation. ||| एक एजेंट जो उपलब्धता जाँचता है और उपयोगकर्ता की पुष्टि के बाद अपॉइंटमेंट बुक करता है।
+An agent that drafts quotations from internal price data for manager approval. ||| एक एजेंट जो आंतरिक मूल्य डेटा से कोटेशन का मसौदा बनाकर मैनेजर की मंज़ूरी के लिए देता है।
+An internal knowledge assistant restricted by team and document permissions. ||| टीम और दस्तावेज़ अनुमतियों से सीमित एक आंतरिक नॉलेज असिस्टेंट।
+Narrow tool design with permission checks ||| अनुमति जाँच के साथ सीमित टूल डिज़ाइन
+Human approval for consequential actions ||| अहम कार्रवाइयों के लिए मानवीय मंज़ूरी
+Per-tenant data isolation ||| प्रति-टेनेंट डेटा अलगाव
+Evaluation test sets and prompt versioning ||| मूल्यांकन टेस्ट सेट और प्रॉम्प्ट वर्ज़निंग
+Cost and quota controls ||| लागत और कोटा नियंत्रण
+Email / WhatsApp ||| ईमेल / WhatsApp
+Internal APIs ||| आंतरिक API
+Private deployments where required ||| ज़रूरत पड़ने पर निजी डिप्लॉयमेंट
+Agents never get unrestricted access. Each tool validates fields, checks permissions and logs old/new values. Refunds, payments and contract actions are not automated without explicit controls. ||| एजेंट को कभी असीमित एक्सेस नहीं मिलता। हर टूल फ़ील्ड सत्यापित करता है, अनुमतियाँ जाँचता है और पुराने/नए मान लॉग करता है। रिफ़ंड, भुगतान और अनुबंध कार्रवाइयाँ स्पष्ट नियंत्रण के बिना ऑटोमेट नहीं होतीं।
+Agents are probabilistic. We design for supervised operation and do not promise fully autonomous behaviour. ||| एजेंट संभाव्यता-आधारित होते हैं। हम निगरानी वाले संचालन के लिए डिज़ाइन करते हैं और पूरी तरह स्वायत्त व्यवहार का वादा नहीं करते।
+Can the agent run fully on its own? ||| क्या एजेंट पूरी तरह अपने-आप चल सकता है?
+Not for external communication, financial/legal commitments, sensitive records or irreversible actions - those always get human approval. ||| बाहरी संवाद, वित्तीय/कानूनी प्रतिबद्धताओं, संवेदनशील रिकॉर्ड या अपरिवर्तनीय कार्रवाइयों के लिए नहीं - इनके लिए हमेशा मानवीय मंज़ूरी होती है।
+How do you price this? ||| इसकी कीमत कैसे तय होती है?
+Paid discovery first, then milestone-based delivery and an SLA - see engagement models below. ||| पहले सशुल्क डिस्कवरी, फिर माइलस्टोन-आधारित डिलीवरी और SLA - नीचे एंगेजमेंट मॉडल देखें।
+AI Integration & API Development ||| AI इंटीग्रेशन और API डेवलपमेंट
+Provider-agnostic AI integration and API development for your existing systems ||| आपके मौजूदा सिस्टम के लिए प्रोवाइडर-निरपेक्ष AI इंटीग्रेशन और API डेवलपमेंट
+A secure server-side AI gateway and APIs that connect language models to your apps with quotas, logging and fallbacks. ||| एक सुरक्षित सर्वर-साइड AI गेटवे और API जो भाषा मॉडल को आपके ऐप से कोटा, लॉगिंग और फ़ॉलबैक के साथ जोड़ते हैं।
+Teams that already have software and want to add AI features safely. ||| ऐसी टीमें जिनके पास पहले से सॉफ़्टवेयर है और जो सुरक्षित तरीके से AI फ़ीचर जोड़ना चाहती हैं।
+Calling an AI provider directly from an app exposes keys, creates cost surprises and locks you to one vendor. ||| ऐप से सीधे AI प्रोवाइडर को कॉल करने से कुंजियाँ उजागर होती हैं, लागत में अचानक उछाल आता है और आप एक वेंडर में बँध जाते हैं।
+Wrap one or more AI providers behind a single versioned API. ||| एक या अधिक AI प्रोवाइडर को एक वर्ज़न वाली API के पीछे रखें।
+Add per-user and per-tenant quotas and monthly spend caps. ||| प्रति-उपयोगकर्ता और प्रति-टेनेंट कोटा तथा मासिक खर्च सीमा जोड़ें।
+Return schema-validated JSON for downstream workflows. ||| आगे के वर्कफ़्लो के लिए स्कीमा-सत्यापित JSON लौटाएँ।
+Add retrieval over your documents with tenant isolation. ||| टेनेंट अलगाव के साथ आपके दस्तावेज़ों पर रिट्रीवल जोड़ें।
+Provider/model adapters ||| प्रोवाइडर/मॉडल एडेप्टर
+Timeouts, retries with backoff and fallbacks ||| टाइमआउट, बैकऑफ़ के साथ रीट्राई और फ़ॉलबैक
+Usage, latency and cost logging ||| उपयोग, लेटेंसी और लागत लॉगिंग
+Prompt versioning and regression tests ||| प्रॉम्प्ट वर्ज़निंग और रिग्रेशन टेस्ट
+Structured output validation ||| स्ट्रक्चर्ड आउटपुट सत्यापन
+OpenAI-compatible and other LLM providers ||| OpenAI-संगत और अन्य LLM प्रोवाइडर
+Your REST/webhook APIs ||| आपकी REST/वेबहुक API
+PostgreSQL / pgvector or managed vector DB ||| PostgreSQL / pgvector या मैनेज्ड वेक्टर DB
+Queue / cache ||| क्यू / कैश
+API keys live in server-side secrets, never in browser code or repositories. Logs minimise or redact prompt content, with separate credentials per environment/client. ||| API कुंजियाँ सर्वर-साइड सीक्रेट में रहती हैं, ब्राउज़र कोड या रिपॉज़िटरी में कभी नहीं। लॉग में प्रॉम्प्ट सामग्री न्यूनतम या संपादित रहती है, और हर एनवायरनमेंट/क्लाइंट के अलग क्रेडेंशियल होते हैं।
+Provider behaviour, pricing and terms change; we document the configuration and review vendor data-processing terms with you. ||| प्रोवाइडर का व्यवहार, कीमतें और शर्तें बदलती रहती हैं; हम कॉन्फ़िगरेशन दर्ज करते हैं और वेंडर की डेटा-प्रोसेसिंग शर्तों की आपके साथ समीक्षा करते हैं।
+Can we switch AI providers later? ||| क्या हम बाद में AI प्रोवाइडर बदल सकते हैं?
+That is the purpose of the adapter layer: model and provider are configuration, not code changes spread through your app. ||| एडेप्टर लेयर का यही उद्देश्य है: मॉडल और प्रोवाइडर कॉन्फ़िगरेशन हैं, आपके ऐप में फैले कोड-बदलाव नहीं।
+How is cost controlled? ||| लागत कैसे नियंत्रित होती है?
+Per-user/IP/tenant quotas, monthly spend caps with alerts, and per-feature cost reporting. ||| प्रति-उपयोगकर्ता/IP/टेनेंट कोटा, अलर्ट के साथ मासिक खर्च सीमा, और प्रति-फ़ीचर लागत रिपोर्टिंग।
+Real Estate ||| रियल एस्टेट
+real estate AI chatbot and property lead automation ||| रियल एस्टेट AI चैटबॉट और प्रॉपर्टी लीड ऑटोमेशन
+AI lead qualification and site-visit scheduling for real-estate teams ||| रियल-एस्टेट टीमों के लिए AI लीड योग्यता जाँच और साइट-विज़िट शेड्यूलिंग
+Property portals, ads and walk-ins generate many low-detail enquiries. Agents lose time on repeat questions and coordinating visits. ||| प्रॉपर्टी पोर्टल, विज्ञापन और वॉक-इन बहुत-सी कम जानकारी वाली पूछताछ लाते हैं। एजेंट दोहराए सवालों और विज़िट के तालमेल में समय गँवाते हैं।
+Enquiry arrives ||| पूछताछ आती है
+Website chat, WhatsApp or a portal lead form. ||| वेबसाइट चैट, WhatsApp या पोर्टल लीड फ़ॉर्म।
+Assistant answers ||| असिस्टेंट जवाब देता है
+Project, location, configuration and availability answers from your approved property sheet. ||| आपकी स्वीकृत प्रॉपर्टी शीट से प्रोजेक्ट, लोकेशन, कॉन्फ़िगरेशन और उपलब्धता के जवाब।
+Qualify ||| योग्यता जाँच
+Budget band, timeline, preferred area and financing intent captured as structured fields. ||| बजट दायरा, समय-सीमा, पसंदीदा क्षेत्र और फ़ाइनेंसिंग की मंशा व्यवस्थित फ़ील्ड में दर्ज।
+Book a visit ||| विज़िट बुक करें
+Reads agent availability and asks the buyer to confirm before creating the booking. ||| एजेंट की उपलब्धता पढ़ता है और बुकिंग बनाने से पहले खरीदार से पुष्टि माँगता है।
+Hand over ||| सौंपना
+CRM lead with summary goes to the assigned agent; reminders and SLA alerts follow. ||| सारांश सहित CRM लीड नियुक्त एजेंट को जाती है; रिमाइंडर और SLA अलर्ट पीछे आते हैं।
+Property knowledge assistant with stock and price "as of" dates ||| स्टॉक और कीमत की "तारीख तक" जानकारी वाला प्रॉपर्टी नॉलेज असिस्टेंट
+Lead scoring suggestions for the sales manager ||| सेल्स मैनेजर के लिए लीड स्कोरिंग सुझाव
+Site-visit reminders by approved WhatsApp template ||| स्वीकृत WhatsApp टेम्पलेट से साइट-विज़िट रिमाइंडर
+Availability and price change quickly; answers show their "as of" date and never promise a price or booking without confirmation. No investment advice. ||| उपलब्धता और कीमत जल्दी बदलती हैं; जवाब अपनी "तारीख तक" दिखाते हैं और पुष्टि के बिना कभी कीमत या बुकिंग का वादा नहीं करते। कोई निवेश सलाह नहीं।
+Clinics & Healthcare Administration ||| क्लिनिक और हेल्थकेयर प्रशासन
+clinic appointment chatbot and front-desk automation ||| क्लिनिक अपॉइंटमेंट चैटबॉट और फ़्रंट-डेस्क ऑटोमेशन
+Appointment and front-desk automation for clinics - administrative only ||| क्लिनिकों के लिए अपॉइंटमेंट और फ़्रंट-डेस्क ऑटोमेशन - केवल प्रशासनिक
+Front desks spend the day answering the same timing, fee-structure and appointment questions, and missed calls mean missed bookings. ||| फ़्रंट डेस्क दिन भर समय, फ़ीस और अपॉइंटमेंट के वही सवाल सुनते रहते हैं, और छूटी कॉल यानी छूटी बुकिंग।
+Patient asks ||| मरीज़ पूछता है
+Website chat, WhatsApp or phone (voice pilot). ||| वेबसाइट चैट, WhatsApp या फ़ोन (वॉइस पायलट)।
+Admin answers ||| प्रशासनिक जवाब
+Opening hours, doctors available, location, documents to bring, from approved content. ||| स्वीकृत सामग्री से खुलने का समय, उपलब्ध डॉक्टर, स्थान, साथ लाने वाले दस्तावेज़।
+Triage to human ||| इंसान तक ट्राइएज
+Any symptom, emergency or clinical question is not answered; the assistant shows emergency guidance and offers a callback. ||| किसी भी लक्षण, आपातकाल या चिकित्सकीय सवाल का जवाब नहीं दिया जाता; असिस्टेंट आपातकालीन निर्देश दिखाता है और कॉलबैक देता है।
+Book appointment ||| अपॉइंटमेंट बुक करें
+Checks the calendar and confirms details with the patient before booking. ||| कैलेंडर जाँचता है और बुकिंग से पहले मरीज़ से विवरण की पुष्टि करता है।
+Reminders ||| रिमाइंडर
+Approved reminder templates to opted-in patients; reschedule requests go to staff. ||| ऑप्ट-इन मरीज़ों को स्वीकृत रिमाइंडर टेम्पलेट; पुनर्निर्धारण अनुरोध स्टाफ़ को जाते हैं।
+Appointment booking and rescheduling ||| अपॉइंटमेंट बुकिंग और पुनर्निर्धारण
+Admin FAQ assistant ||| प्रशासनिक FAQ असिस्टेंट
+Reminder and follow-up notifications ||| रिमाइंडर और फ़ॉलो-अप सूचनाएँ
+No diagnosis, treatment advice or interpretation of medical records. Health data is sensitive: we minimise collection, restrict access and agree retention and consent with your counsel before launch. ||| कोई निदान, उपचार सलाह या मेडिकल रिकॉर्ड की व्याख्या नहीं। स्वास्थ्य डेटा संवेदनशील है: हम संग्रह न्यूनतम रखते हैं, एक्सेस सीमित करते हैं और लॉन्च से पहले आपके वकील के साथ रिटेंशन व सहमति तय करते हैं।
+Education & Coaching ||| शिक्षा और कोचिंग
+admission enquiry chatbot for institutes ||| संस्थानों के लिए एडमिशन पूछताछ चैटबॉट
+Admission enquiry automation for schools, colleges and coaching institutes ||| स्कूल, कॉलेज और कोचिंग संस्थानों के लिए एडमिशन पूछताछ ऑटोमेशन
+Admission season floods staff with course, fee-process and eligibility questions and follow-ups slip through. ||| एडमिशन के मौसम में स्टाफ़ पर कोर्स, फ़ीस-प्रक्रिया और पात्रता के सवालों की बाढ़ आ जाती है और फ़ॉलो-अप छूट जाते हैं।
+Enquiry ||| पूछताछ
+Parent or student asks on the website or WhatsApp. ||| अभिभावक या छात्र वेबसाइट या WhatsApp पर पूछते हैं।
+Course answers ||| कोर्स के जवाब
+Eligibility, batches, documents and process answered from the current prospectus. ||| मौजूदा प्रॉस्पेक्टस से पात्रता, बैच, दस्तावेज़ और प्रक्रिया के जवाब।
+Capture ||| कैप्चर
+Course interest, city and contact preference recorded with consent. ||| कोर्स में रुचि, शहर और संपर्क की पसंद सहमति के साथ दर्ज।
+Counsellor routing ||| काउंसलर रूटिंग
+Lead assigned by course or city; callback slot offered. ||| लीड कोर्स या शहर के अनुसार सौंपी जाती है; कॉलबैक स्लॉट दिया जाता है।
+Drafted follow-up reminders for the counsellor; approved templates for opted-in contacts. ||| काउंसलर के लिए फ़ॉलो-अप रिमाइंडर के ड्राफ़्ट; ऑप्ट-इन संपर्कों के लिए स्वीकृत टेम्पलेट।
+Knowledge chatbot for prospectus and FAQs ||| प्रॉस्पेक्टस और FAQ के लिए नॉलेज चैटबॉट
+Counsellor lead routing ||| काउंसलर लीड रूटिंग
+Admission follow-up tracking ||| एडमिशन फ़ॉलो-अप ट्रैकिंग
+Fees, dates and seats are shown only from approved current data. Where minors are involved, collect guardian contact and consent appropriately - review with your counsel. ||| फ़ीस, तारीखें और सीटें केवल स्वीकृत ताज़ा डेटा से दिखाई जाती हैं। जहाँ नाबालिग शामिल हों, वहाँ अभिभावक का संपर्क और सहमति उचित रूप से लें - अपने वकील से समीक्षा करवाएँ।
+SMEs / local businesses ||| SME / स्थानीय व्यवसाय
+Missed enquiries, repetitive FAQs, slow response ||| छूटी पूछताछ, दोहराए जाने वाले FAQ, धीमा जवाब
+Website chatbot + WhatsApp enquiry capture + CRM notifications ||| वेबसाइट चैटबॉट + WhatsApp पूछताछ कैप्चर + CRM सूचनाएँ
+Manufacturers / distributors ||| निर्माता / वितरक
+Product catalogue questions, RFQs, document handling ||| प्रोडक्ट कैटलॉग के सवाल, RFQ, दस्तावेज़ प्रबंधन
+Product assistant + RFQ intake + document extraction ||| प्रोडक्ट असिस्टेंट + RFQ इनटेक + दस्तावेज़ एक्सट्रैक्शन
+E-commerce / retail ||| ई-कॉमर्स / रिटेल
+Product discovery, order FAQs, abandoned enquiries ||| प्रोडक्ट खोज, ऑर्डर FAQ, अधूरी पूछताछ
+Shopping assistant + order support + CRM integration ||| शॉपिंग असिस्टेंट + ऑर्डर सपोर्ट + CRM इंटीग्रेशन
+Professional services ||| प्रोफ़ेशनल सर्विसेज़
+Document search, intake, scheduling, proposals ||| दस्तावेज़ खोज, इनटेक, शेड्यूलिंग, प्रस्ताव
+Private knowledge assistant + intake forms + workflow automation ||| निजी नॉलेज असिस्टेंट + इनटेक फ़ॉर्म + वर्कफ़्लो ऑटोमेशन
+Starter website chatbot ||| स्टार्टर वेबसाइट चैटबॉट
+Setup + monthly support/usage ||| सेटअप + मासिक सपोर्ट/उपयोग
+Knowledge volume, monthly conversations, model, hosting, support ||| नॉलेज वॉल्यूम, मासिक बातचीत, मॉडल, होस्टिंग, सपोर्ट
+WhatsApp automation ||| WhatsApp ऑटोमेशन
+Setup + platform usage + support ||| सेटअप + प्लेटफ़ॉर्म उपयोग + सपोर्ट
+Meta message charges as applicable, templates, provider, volume ||| लागू होने पर Meta संदेश शुल्क, टेम्पलेट, प्रोवाइडर, वॉल्यूम
+Voice agent pilot ||| वॉइस एजेंट पायलट
+Setup + per-minute usage / monthly minimum ||| सेटअप + प्रति-मिनट उपयोग / मासिक न्यूनतम
+Telephony, speech-to-text, text-to-speech, LLM, concurrency, storage ||| टेलीफ़ोनी, स्पीच-टू-टेक्स्ट, टेक्स्ट-टू-स्पीच, LLM, कंकरेंसी, स्टोरेज
+AI-enabled website ||| AI-सक्षम वेबसाइट
+Project fee + maintenance ||| प्रोजेक्ट फ़ीस + रखरखाव
+Pages, integrations, content migration, custom functions, hosting ||| पेज, इंटीग्रेशन, कंटेंट माइग्रेशन, कस्टम फ़ंक्शन, होस्टिंग
+Workflow automation ||| वर्कफ़्लो ऑटोमेशन
+Discovery + implementation + support ||| डिस्कवरी + कार्यान्वयन + सपोर्ट
+Number of workflows, apps, exceptions, execution volume ||| वर्कफ़्लो की संख्या, ऐप, अपवाद, निष्पादन वॉल्यूम
+Enterprise custom AI ||| एंटरप्राइज़ कस्टम AI
+Paid discovery + milestones + SLA ||| सशुल्क डिस्कवरी + माइलस्टोन + SLA
+Security, integrations, data volume, deployment, uptime, support ||| सुरक्षा, इंटीग्रेशन, डेटा वॉल्यूम, डिप्लॉयमेंट, अपटाइम, सपोर्ट
+Do you publish fixed prices? ||| क्या आप तय कीमतें प्रकाशित करते हैं?
+Not until we understand your volumes, integrations and support needs - AI services have real usage costs (model, telephony, messaging) that vary. We provide a written, scoped quote with inclusions, exclusions, usage caps and overage rates. ||| तब तक नहीं जब तक हम आपके वॉल्यूम, इंटीग्रेशन और सपोर्ट की ज़रूरतें न समझ लें - AI सेवाओं में उपयोग की असली लागत (मॉडल, टेलीफ़ोनी, मैसेजिंग) होती है जो बदलती रहती है। हम लिखित, स्कोप्ड कोट देते हैं जिसमें शामिल, बाहर की चीज़ें, उपयोग सीमा और अतिरिक्त दरें होती हैं।
+Can AI guarantee savings or 100% accuracy? ||| क्या AI बचत या 100% सटीकता की गारंटी दे सकता है?
+No. Results depend on your process, data and adoption. We measure against a baseline agreed up front and never promise guaranteed savings or perfect accuracy. ||| नहीं। नतीजे आपकी प्रक्रिया, डेटा और अपनाने पर निर्भर करते हैं। हम पहले से तय बेसलाइन से मापते हैं और गारंटीशुदा बचत या पूर्ण सटीकता का वादा कभी नहीं करते।
+Where is our data processed? ||| हमारा डेटा कहाँ प्रोसेस होता है?
+It depends on the AI provider and hosting chosen. We review provider data-processing terms, retention and training-use settings with you before selecting one, and keep demo, production and client environments separate. ||| यह चुने गए AI प्रोवाइडर और होस्टिंग पर निर्भर करता है। चुनने से पहले हम आपके साथ प्रोवाइडर की डेटा-प्रोसेसिंग शर्तों, रिटेंशन और ट्रेनिंग-उपयोग सेटिंग की समीक्षा करते हैं, और डेमो, प्रोडक्शन व क्लाइंट एनवायरनमेंट अलग रखते हैं।
+Does a human stay in the loop? ||| क्या इंसान प्रक्रिया में शामिल रहता है?
+Yes for external communications, financial or legal commitments, sensitive records, irreversible actions and low-confidence outputs. ||| हाँ - बाहरी संवाद, वित्तीय या कानूनी प्रतिबद्धताओं, संवेदनशील रिकॉर्ड, अपरिवर्तनीय कार्रवाइयों और कम भरोसे वाले आउटपुट के लिए।
+Can I try something before committing? ||| क्या मैं प्रतिबद्ध होने से पहले कुछ आज़मा सकता/सकती हूँ?
+You can use the sample chatbot, workflow simulator and AI Business Assessment on this site. Pilots are available for some services after scoping. ||| आप इस साइट पर सैंपल चैटबॉट, वर्कफ़्लो सिमुलेटर और AI बिज़नेस असेसमेंट इस्तेमाल कर सकते हैं। स्कोपिंग के बाद कुछ सेवाओं के लिए पायलट उपलब्ध हैं।
+Do you work outside India? ||| क्या आप भारत के बाहर काम करते हैं?
+We start with Indian businesses and are architected to serve international clients; data-protection obligations are mapped per jurisdiction. ||| हम भारतीय व्यवसायों से शुरुआत करते हैं और अंतरराष्ट्रीय क्लाइंट को सेवा देने के लिए बने हैं; डेटा-सुरक्षा के दायित्व हर क्षेत्राधिकार के अनुसार तय होते हैं।
+RAG (retrieval-augmented generation) ||| RAG (रिट्रीवल-ऑगमेंटेड जेनरेशन)
+The assistant first retrieves relevant passages from your approved content, then writes an answer based on them - and can cite the source. ||| असिस्टेंट पहले आपके स्वीकृत कंटेंट से संबंधित अंश ढूँढता है, फिर उनके आधार पर जवाब लिखता है - और स्रोत बता सकता है।
+Prompt injection ||| प्रॉम्प्ट इंजेक्शन
+Text (in a message, file or web page) that tries to trick an AI into ignoring its instructions. We treat all such content as untrusted. ||| संदेश, फ़ाइल या वेब पेज में ऐसा टेक्स्ट जो AI को उसके निर्देश अनदेखे करने के लिए चकमा देने की कोशिश करता है। हम ऐसी सारी सामग्री को अविश्वसनीय मानते हैं।
+Passing a conversation to a person, with context, when the AI is unsure or the customer asks. ||| जब AI अनिश्चित हो या ग्राहक कहे, तब संदर्भ सहित बातचीत किसी व्यक्ति को सौंप देना।
+Message template (WhatsApp) ||| मैसेज टेम्पलेट (WhatsApp)
+A pre-approved message format that businesses must use to start a conversation outside the customer-service window. ||| पहले से स्वीकृत संदेश का प्रारूप जिसका उपयोग व्यवसायों को ग्राहक-सेवा विंडो के बाहर बातचीत शुरू करने के लिए करना ज़रूरी है।
+Opt-in ||| ऑप्ट-इन
+A recorded permission from a person to receive messages from you. ||| किसी व्यक्ति की ओर से आपसे संदेश पाने की दर्ज की गई अनुमति।
+AI gateway ||| AI गेटवे
+A server-side layer that sits between your app and AI providers, handling keys, quotas, logging, retries and fallbacks. ||| एक सर्वर-साइड लेयर जो आपके ऐप और AI प्रोवाइडर के बीच बैठकर कुंजियाँ, कोटा, लॉगिंग, रीट्राई और फ़ॉलबैक सँभालती है।
+Confidence score ||| कॉन्फ़िडेंस स्कोर
+An estimate of how sure the system is about an extracted value or answer; low-confidence items go to human review. ||| निकाले गए मान या जवाब को लेकर सिस्टम कितना आश्वस्त है इसका अनुमान; कम भरोसे वाले आइटम मानवीय समीक्षा में जाते हैं।
+What services does BrightPath Home Services offer? ||| BrightPath Home Services कौन-सी सेवाएँ देती है?
+BrightPath (a fictional sample company) offers plumbing, electrical repairs, deep cleaning and AC servicing for homes and small offices. ||| BrightPath (एक काल्पनिक सैंपल कंपनी) घरों और छोटे दफ़्तरों के लिए प्लंबिंग, बिजली की मरम्मत, डीप क्लीनिंग और AC सर्विसिंग देती है।
+What are your opening hours? ||| आपके खुलने का समय क्या है?
+Our sample hours are Monday to Saturday, 9:00 am to 7:00 pm. We are closed on Sundays and public holidays. ||| हमारा सैंपल समय सोमवार से शनिवार, सुबह 9:00 से शाम 7:00 बजे तक है। रविवार और सार्वजनिक छुट्टियों पर हम बंद रहते हैं।
+How do I book a service visit? ||| मैं सर्विस विज़िट कैसे बुक करूँ?
+Share your name, address area, service needed and a preferred time slot. A coordinator confirms the booking by message. Bookings are not final until confirmed. ||| अपना नाम, पते का क्षेत्र, ज़रूरी सेवा और पसंदीदा समय स्लॉट बताएँ। कोऑर्डिनेटर संदेश से बुकिंग की पुष्टि करता है। पुष्टि होने तक बुकिंग अंतिम नहीं है।
+How much does a visit cost? ||| एक विज़िट की लागत कितनी है?
+Sample policy: a visit/inspection fee applies and is adjusted against the job if you proceed. Exact job prices depend on the work and are quoted before we start. ||| सैंपल नीति: विज़िट/निरीक्षण शुल्क लगता है और काम करवाने पर वह काम की कीमत में समायोजित हो जाता है। काम की सटीक कीमत काम पर निर्भर है और शुरू करने से पहले बताई जाती है।
+Do you offer same-day emergency service? ||| क्या आप उसी दिन आपातकालीन सेवा देते हैं?
+For urgent issues such as leaks or power faults we try to arrive the same day when slots exist, but same-day service is not guaranteed. ||| रिसाव या बिजली की खराबी जैसी ज़रूरी समस्याओं के लिए, स्लॉट होने पर हम उसी दिन पहुँचने की कोशिश करते हैं, पर उसी दिन सेवा की गारंटी नहीं है।
+Which areas do you serve? ||| आप कौन-से इलाकों में सेवा देते हैं?
+In this sample we serve the central and south zones of the fictional city. Please share your pin code and a coordinator will confirm coverage. ||| इस सैंपल में हम काल्पनिक शहर के सेंट्रल और साउथ ज़ोन में सेवा देते हैं। कृपया अपना पिन कोड बताएँ, कोऑर्डिनेटर कवरेज की पुष्टि करेगा।
+What payment methods do you accept? ||| आप कौन-से भुगतान तरीके स्वीकार करते हैं?
+Sample policy: UPI, cards and cash are accepted after the job is completed. An invoice is sent by email or WhatsApp. ||| सैंपल नीति: काम पूरा होने के बाद UPI, कार्ड और नकद स्वीकार किए जाते हैं। इनवॉइस ईमेल या WhatsApp से भेजा जाता है।
+Is there a warranty on repairs? ||| क्या मरम्मत पर वारंटी है?
+Sample policy: repair work carries a 30-day service warranty on the work performed. Parts carry the manufacturer warranty where applicable. ||| सैंपल नीति: मरम्मत के काम पर किए गए काम की 30 दिन की सर्विस वारंटी होती है। जहाँ लागू हो, पुर्ज़ों पर निर्माता की वारंटी मिलती है।
+How can I reschedule or cancel a booking? ||| मैं बुकिंग का समय बदलने या रद्द करने के लिए क्या करूँ?
+Reply to your confirmation message at least 4 hours before the slot to reschedule or cancel at no charge. ||| स्लॉट से कम से कम 4 घंटे पहले अपने पुष्टि संदेश का जवाब दें, समय बदलना या रद्द करना निःशुल्क है।
+Are your technicians background verified? ||| क्या आपके टेक्नीशियन का बैकग्राउंड सत्यापित है?
+In this sample company, technicians carry an ID card and are employed staff who complete an onboarding check. ||| इस सैंपल कंपनी में टेक्नीशियन आईडी कार्ड रखते हैं और नियुक्त स्टाफ़ हैं जो ऑनबोर्डिंग जाँच पूरी करते हैं।
+Which best describes your business? ||| आपके बिज़नेस का सबसे सही विवरण कौन-सा है?
+Clinic / healthcare admin ||| क्लिनिक / हेल्थकेयर प्रशासन
+Education / coaching ||| शिक्षा / कोचिंग
+Retail / e-commerce ||| रिटेल / ई-कॉमर्स
+Manufacturing / distribution ||| मैन्युफ़ैक्चरिंग / वितरण
+Professional / other services ||| प्रोफ़ेशनल / अन्य सेवाएँ
+What slows your team down most? (choose any) ||| आपकी टीम को सबसे ज़्यादा क्या धीमा करता है? (कोई भी चुनें)
+Missed or slow replies to enquiries ||| पूछताछ के छूटे या धीमे जवाब
+Answering the same questions repeatedly ||| बार-बार वही सवाल दोहराना
+Manual data entry between tools ||| टूल के बीच हाथ से डेटा एंट्री
+Inconsistent lead follow-up ||| लीड का अनियमित फ़ॉलो-अप
+Reading and typing in documents (invoices, forms) ||| दस्तावेज़ पढ़ना और टाइप करना (इनवॉइस, फ़ॉर्म)
+Phone calls we cannot always answer ||| फ़ोन कॉल जो हम हमेशा नहीं उठा पाते
+Where do customers contact you today? ||| ग्राहक आज आपसे कहाँ संपर्क करते हैं?
+Website ||| वेबसाइट
+Phone ||| फ़ोन
+In person ||| आमने-सामने
+Roughly how many enquiries do you get per month? ||| आपको महीने में लगभग कितनी पूछताछ मिलती हैं?
+Under 100 ||| 100 से कम
+100 - 1,000 ||| 100 - 1,000
+More than 1,000 ||| 1,000 से अधिक
+How do you track leads today? ||| आप आज लीड कैसे ट्रैक करते हैं?
+A CRM (Zoho, HubSpot, etc.) ||| एक CRM (Zoho, HubSpot आदि)
+Spreadsheets ||| स्प्रेडशीट
+We don't track them consistently ||| हम उन्हें नियमित रूप से ट्रैक नहीं करते
+Which documents take the most effort? ||| कौन-से दस्तावेज़ सबसे ज़्यादा मेहनत लेते हैं?
+Invoices / purchase orders ||| इनवॉइस / परचेज़ ऑर्डर
+Application / intake forms ||| आवेदन / इनटेक फ़ॉर्म
+Contracts / long PDFs ||| अनुबंध / लंबे PDF
+About how many calls do you receive per day? ||| आपको रोज़ लगभग कितनी कॉल आती हैं?
+Under 20 ||| 20 से कम
+20 - 100 ||| 20 - 100
+More than 100 ||| 100 से अधिक
+Visitor asks a question -> assistant answers from approved content (with source) -> captures contact details -> lead created -> human follows up. ||| विज़िटर सवाल पूछता है -> असिस्टेंट स्वीकृत कंटेंट से (स्रोत सहित) जवाब देता है -> संपर्क विवरण लेता है -> लीड बनती है -> इंसान फ़ॉलो-अप करता है।
+Customer messages on WhatsApp -> flow asks qualifying questions -> opted-in lead created in CRM -> owner notified with SLA timer. ||| ग्राहक WhatsApp पर संदेश भेजता है -> फ़्लो योग्यता के सवाल पूछता है -> ऑप्ट-इन लीड CRM में बनती है -> SLA टाइमर के साथ ज़िम्मेदार को सूचना।
+Call arrives -> assistant answers routine questions or takes details -> booking confirmed with caller -> summary sent -> transfer to staff if needed. ||| कॉल आती है -> असिस्टेंट रोज़मर्रा के सवालों के जवाब देता है या विवरण लेता है -> कॉलर से बुकिंग की पुष्टि -> सारांश भेजा जाता है -> ज़रूरत हो तो स्टाफ़ को ट्रांसफ़र।
+Visitor searches or asks the site assistant -> recommended page/service -> consent-based enquiry form -> attributed lead in CRM. ||| विज़िटर साइट पर खोजता है या असिस्टेंट से पूछता है -> सुझाया गया पेज/सेवा -> सहमति-आधारित पूछताछ फ़ॉर्म -> CRM में स्रोत सहित लीड।
+Request arrives (form/email) -> AI classifies and extracts fields -> routed to owner -> approval step -> CRM/tool updated -> reminder if overdue. ||| अनुरोध आता है (फ़ॉर्म/ईमेल) -> AI वर्गीकृत करता है और फ़ील्ड निकालता है -> ज़िम्मेदार को रूट -> मंज़ूरी चरण -> CRM/टूल अपडेट -> देरी पर रिमाइंडर।
+New lead -> summary and suggested priority for a human -> follow-up task and reminder -> drafted message approved before sending. ||| नई लीड -> इंसान के लिए सारांश और सुझाई प्राथमिकता -> फ़ॉलो-अप टास्क और रिमाइंडर -> तैयार संदेश भेजने से पहले मंज़ूर।
+Document received -> OCR/extraction -> confidence check -> low-confidence fields to review queue -> validated export to your system. ||| दस्तावेज़ मिला -> OCR/एक्सट्रैक्शन -> भरोसे की जाँच -> कम भरोसे वाले फ़ील्ड समीक्षा कतार में -> सत्यापित एक्सपोर्ट आपके सिस्टम में।
+Your app calls one secure gateway -> quotas and logging applied -> provider answers -> validated output returned. ||| आपका ऐप एक सुरक्षित गेटवे को कॉल करता है -> कोटा और लॉगिंग लागू -> प्रोवाइडर जवाब देता है -> सत्यापित आउटपुट लौटता है।
+Set up a basic CRM or shared lead sheet first - automation needs a place to put leads. ||| पहले एक बुनियादी CRM या साझा लीड शीट बनाएँ - ऑटोमेशन को लीड रखने की जगह चाहिए।
+At under 100 enquiries a month, start light (FAQ assistant plus a good enquiry form). Heavier automation may not pay back yet. ||| महीने में 100 से कम पूछताछ पर हल्के से शुरू करें (FAQ असिस्टेंट और अच्छा पूछताछ फ़ॉर्म)। भारी ऑटोमेशन का खर्च अभी शायद न निकले।
+Document extraction should include a human review queue; accuracy must be measured on your own documents. ||| दस्तावेज़ एक्सट्रैक्शन में मानवीय समीक्षा कतार होनी चाहिए; सटीकता आपके अपने दस्तावेज़ों पर मापी जानी चाहिए।
+Voice is best started as a limited pilot: telephony costs, languages and compliance need testing. ||| वॉइस की शुरुआत सीमित पायलट से करना बेहतर है: टेलीफ़ोनी लागत, भाषाओं और अनुपालन का परीक्षण ज़रूरी है।
+For healthcare we limit automation to administrative tasks - no diagnosis or clinical advice. ||| हेल्थकेयर में हम ऑटोमेशन को प्रशासनिक कामों तक सीमित रखते हैं - कोई निदान या चिकित्सकीय सलाह नहीं।
+Your answers did not point to one clear starting point - a short consultation will help identify one. ||| आपके जवाबों से कोई एक साफ़ शुरुआती बिंदु नहीं मिला - एक छोटा परामर्श उसे पहचानने में मदद करेगा।
+This is a preliminary, rule-based suggestion based on a few answers. It is not an audit, a quotation or a guarantee of results. ||| यह कुछ जवाबों पर आधारित प्रारंभिक, नियम-आधारित सुझाव है। यह ऑडिट, कोटेशन या नतीजों की गारंटी नहीं है।
+I agree that ||| मैं सहमत हूँ कि
+may contact me about this enquiry using the details above, and may process them as described in the Privacy Policy. I can withdraw consent at any time by emailing ||| ऊपर दिए विवरण से इस पूछताछ के बारे में मुझसे संपर्क कर सकते हैं, और गोपनीयता नीति में बताए अनुसार उन्हें प्रोसेस कर सकते हैं। मैं कभी भी इस पते पर ईमेल करके सहमति वापस ले सकता/सकती हूँ:
+Other ||| अन्य
+Contact TechPro ||| TechPro से संपर्क करें
+Send enquiry ||| पूछताछ भेजें
+Tell us briefly what you need. We reply with a short, practical next step - not a sales script. ||| संक्षेप में बताएँ कि आपको क्या चाहिए। हम एक छोटे, व्यावहारिक अगले कदम के साथ जवाब देते हैं - सेल्स स्क्रिप्ट नहीं।
+Your name ||| आपका नाम
+Business name ||| बिज़नेस का नाम
+Work email ||| कार्य ईमेल
+Phone / WhatsApp ||| फ़ोन / WhatsApp
+Service of interest ||| रुचि की सेवा
+Short requirement ||| संक्षिप्त ज़रूरत
+Submit brief ||| ब्रीफ़ जमा करें
+The more detail you share, the more useful our first reply will be. Do not include passwords, customer lists or other confidential data here. ||| आप जितना ज़्यादा विवरण देंगे, हमारा पहला जवाब उतना उपयोगी होगा। यहाँ पासवर्ड, ग्राहक सूची या अन्य गोपनीय डेटा न डालें।
+Industry ||| उद्योग
+Closest service ||| सबसे नज़दीकी सेवा
+Current process ||| मौजूदा प्रक्रिया
+How is this handled today, and by whom? ||| यह आज कैसे और किसके द्वारा सँभाला जाता है?
+Problem to solve ||| हल की जाने वाली समस्या
+Systems to integrate ||| जोड़े जाने वाले सिस्टम
+e.g. Zoho CRM, WhatsApp, website, Tally ||| जैसे Zoho CRM, WhatsApp, वेबसाइट, Tally
+Expected users / monthly volume ||| अपेक्षित उपयोगकर्ता / मासिक वॉल्यूम
+Timeline ||| समय-सीमा
+As soon as possible ||| जितनी जल्दी हो सके
+1-3 months ||| 1-3 महीने
+3-6 months ||| 3-6 महीने
+Just exploring ||| बस देख रहे हैं
+Budget band (optional) ||| बजट दायरा (वैकल्पिक)
+Prefer to discuss ||| चर्चा करना पसंद करूँगा
+Under INR 1 lakh ||| 1 लाख रुपये से कम
+INR 1-3 lakh ||| 1-3 लाख रुपये
+INR 3-10 lakh ||| 3-10 लाख रुपये
+Above INR 10 lakh ||| 10 लाख रुपये से अधिक
+Book a free consultation ||| मुफ़्त परामर्श बुक करें
+Request this slot ||| यह स्लॉट माँगें
+Pick a demo topic and a preferred slot (IST). We will confirm by email - a slot is not booked until we confirm it. ||| डेमो का विषय और पसंदीदा स्लॉट (IST) चुनें। हम ईमेल से पुष्टि करेंगे - हमारी पुष्टि तक स्लॉट बुक नहीं माना जाएगा।
+Demo / consultation topic ||| डेमो / परामर्श का विषय
+Preferred date ||| पसंदीदा तारीख
+Preferred time (IST) ||| पसंदीदा समय (IST)
+Anything we should know? (optional) ||| कुछ और जो हमें पता होना चाहिए? (वैकल्पिक)
+Assessment follow-up ||| असेसमेंट फ़ॉलो-अप
+Request consultation ||| परामर्श का अनुरोध करें
+This field is required. ||| यह फ़ील्ड ज़रूरी है।
+Enter a valid email address. ||| सही ईमेल पता दर्ज करें।
+Enter a valid phone number. ||| सही फ़ोन नंबर दर्ज करें।
+Please choose a valid option. ||| कृपया सही विकल्प चुनें।
+Enter a valid date. ||| सही तारीख दर्ज करें।
+Choose today or a future date. ||| आज या भविष्य की तारीख चुनें।
+Please add a little more detail. ||| कृपया थोड़ा और विवरण जोड़ें।
+Consent is required so we can contact you. ||| हम आपसे संपर्क कर सकें, इसके लिए सहमति ज़रूरी है।
+AI Chatbots, WhatsApp Automation & Business Workflows ||| AI चैटबॉट, WhatsApp ऑटोमेशन और बिज़नेस वर्कफ़्लो
+Transform your business with AI-powered solutions: chatbots, WhatsApp automation, voice agents, AI websites and workflow automation, built with human oversight. ||| AI-संचालित समाधानों से अपना बिज़नेस बदलें: चैटबॉट, WhatsApp ऑटोमेशन, वॉइस एजेंट, AI वेबसाइट और वर्कफ़्लो ऑटोमेशन, मानवीय निगरानी के साथ।
+AI Solutions for Business ||| बिज़नेस के लिए AI समाधान
+Practical AI services for business: chatbots, WhatsApp automation, voice agents, AI websites, workflow automation, CRM and document AI. ||| बिज़नेस के लिए व्यावहारिक AI सेवाएँ: चैटबॉट, WhatsApp ऑटोमेशन, वॉइस एजेंट, AI वेबसाइट, वर्कफ़्लो ऑटोमेशन, CRM और डॉक्यूमेंट AI।
+AI Solutions ||| AI समाधान
+AI Solutions by Industry ||| उद्योग के अनुसार AI समाधान
+Distinct AI workflows for real estate, clinic administration and education. ||| रियल एस्टेट, क्लिनिक प्रशासन और शिक्षा के लिए अलग-अलग AI वर्कफ़्लो।
+Interactive AI Demos ||| इंटरैक्टिव AI डेमो
+Try a sample AI chatbot, a workflow simulator and the AI Business Assessment. ||| एक सैंपल AI चैटबॉट, वर्कफ़्लो सिमुलेटर और AI बिज़नेस असेसमेंट आज़माएँ।
+Sample AI Chatbot Demo ||| सैंपल AI चैटबॉट डेमो
+Try a sample business assistant trained on fictional FAQs. ||| काल्पनिक FAQ पर ट्रेन किया हुआ एक सैंपल बिज़नेस असिस्टेंट आज़माएँ।
+Workflow Simulator ||| वर्कफ़्लो सिमुलेटर
+See enquiry, AI classification, CRM and human follow-up in a sandbox. ||| सैंडबॉक्स में पूछताछ, AI वर्गीकरण, CRM और मानवीय फ़ॉलो-अप देखें।
+Answer a few questions and get a preliminary AI opportunity suggestion. ||| कुछ सवालों के जवाब दें और AI अवसर का प्रारंभिक सुझाव पाएँ।
+How we document verified client results. ||| हम सत्यापित क्लाइंट नतीजे कैसे दर्ज करते हैं।
+How we collect and use personal data. ||| हम व्यक्तिगत डेटा कैसे एकत्र और उपयोग करते हैं।
+Terms of use for this website. ||| इस वेबसाइट की उपयोग की शर्तें।
+How cookies and analytics are used. ||| कुकीज़ और एनालिटिक्स का उपयोग कैसे होता है।
+How client data is processed in AI projects. ||| AI प्रोजेक्ट में क्लाइंट डेटा कैसे प्रोसेस होता है।
+Resources, FAQs & Glossary ||| संसाधन, FAQ और शब्दावली
+Guides, FAQs and a plain-English glossary of business AI terms. ||| गाइड, FAQ और बिज़नेस AI शब्दों की सरल शब्दावली।
+Too many submissions from your network. Please try again later. ||| आपके नेटवर्क से बहुत ज़्यादा सबमिशन हुए। कृपया बाद में कोशिश करें।
+Thank you ||| धन्यवाद
+Session expired. Refresh the page. ||| सेशन समाप्त हो गया। पेज रीफ़्रेश करें।
+Too many requests. ||| बहुत ज़्यादा अनुरोध।
+Too many submissions. Try later. ||| बहुत ज़्यादा सबमिशन। बाद में कोशिश करें।
+AI Business Assessment completed. See details. ||| AI बिज़नेस असेसमेंट पूरा हुआ। विवरण देखें।
+Please type a question. ||| कृपया एक सवाल लिखें।
+The daily demo limit has been reached. Please book a consultation to see a full pilot. ||| दैनिक डेमो सीमा पूरी हो गई है। पूरा पायलट देखने के लिए कृपया परामर्श बुक करें।
+I don't have that in the sample knowledge base. In a real deployment I would offer to pass this to a team member. ||| यह मेरे सैंपल नॉलेज बेस में नहीं है। असली डिप्लॉयमेंट में मैं इसे टीम के किसी सदस्य तक पहुँचाने की पेशकश करता।
+AI outputs can be wrong; important decisions need human review. ||| AI के आउटपुट गलत हो सकते हैं; ज़रूरी फ़ैसलों के लिए मानवीय समीक्षा चाहिए।
+Contact us ||| हमसे संपर्क करें
+Call ||| कॉल करें
+Form ||| फ़ॉर्म
+Email ||| ईमेल
+Still have questions? ||| अभी भी कोई सवाल है?
+Talk to us - we reply with a short, practical next step. ||| हमसे बात करें - हम एक छोटे, व्यावहारिक अगले कदम के साथ जवाब देते हैं।
+Proof, not promises ||| वादे नहीं, सबूत
+Our standard ||| हमारा मानक
+Analytics on a phone and printed charts ||| फ़ोन पर एनालिटिक्स और छपे चार्ट
+Team working together around a table ||| मेज़ के आसपास साथ काम करती टीम
+outcome-first approach ||| नतीजे-पहले का तरीका
+Human review ||| मानवीय समीक्षा
+Learn ||| सीखें
+Plain English ||| सरल भाषा
+Sandbox ||| सैंडबॉक्स
+FAQ ||| अक्सर पूछे जाने वाले सवाल
+About us ||| हमारे बारे में
+How we work ||| हम कैसे काम करते हैं
+A practical technology partner for AI, automation and web ||| AI, ऑटोमेशन और वेब के लिए एक व्यावहारिक टेक्नोलॉजी पार्टनर
+We help Indian businesses pick one workflow worth automating, build it carefully, and measure whether it worked. ||| हम भारतीय व्यवसायों को ऑटोमेट करने लायक एक वर्कफ़्लो चुनने, उसे ध्यान से बनाने और यह मापने में मदद करते हैं कि वह काम किया या नहीं।
+Language ||| भाषा
+Solutions by industry ||| उद्योग के अनुसार समाधान
+About TechPro IT Solutions ||| TechPro IT Solutions के बारे में
+Your Trusted Technology Partner. ||| आपका भरोसेमंद टेक्नोलॉजी पार्टनर।
+Sound familiar? ||| क्या यह आपके साथ भी होता है?
+Every business owner faces these problems ||| हर कारोबारी को ये परेशानियाँ झेलनी पड़ती हैं
+Customers message at night - nobody replies ||| रात में ग्राहक मैसेज करते हैं - कोई जवाब नहीं देता
+Same questions answered 50 times a day ||| एक ही सवाल दिन में 50 बार दोहराना पड़ता है
+Leads lost in notebooks and Excel sheets ||| लीड कॉपी और एक्सेल शीट में गुम हो जाती हैं
+Phone calls missed while you are busy ||| आप व्यस्त हों तो फ़ोन कॉल छूट जाती हैं
+TechPro fixes all of these ||| TechPro इन सबका हल देता है
+Simple as 1-2-3 ||| बस 1-2-3 जितना आसान
+Tell us your problem ||| हमें अपनी समस्या बताएँ
+A free 30-minute chat. No technical words. ||| 30 मिनट की मुफ़्त बातचीत। कोई कठिन शब्द नहीं।
+We build it for you ||| हम आपके लिए बनाते हैं
+Chatbot, WhatsApp or website - tested before it goes live. ||| चैटबॉट, WhatsApp या वेबसाइट - लाइव होने से पहले परखा हुआ।
+You get more customers ||| आपको ज़्यादा ग्राहक मिलते हैं
+Faster replies, no lost leads, less daily work. ||| तेज़ जवाब, कोई लीड नहीं खोती, रोज़ का काम कम।
+Replies to customers any time ||| ग्राहकों को किसी भी समय जवाब
+Hindi + English support ||| हिंदी + अंग्रेज़ी सपोर्ट
+Every lead saved automatically ||| हर लीड अपने-आप सेव
+You stay in control ||| कंट्रोल आपके हाथ में
+What you get ||| आपको क्या मिलता है
+Pay only for what you need ||| सिर्फ़ ज़रूरत का भुगतान करें
+Clear pricing - we quote after a free chat. ||| साफ़ कीमत - मुफ़्त बातचीत के बाद कोट देते हैं।
+How it works ||| यह कैसे काम करता है
+Step by step ||| कदम-दर-कदम
+AI Chatbots ||| AI चैटबॉट से
+WhatsApp Automation ||| WhatsApp ऑटोमेशन से
+AI Voice Agents ||| AI वॉइस एजेंट से
+Smart Workflows ||| स्मार्ट वर्कफ़्लो से
+Chatbot ||| चैटबॉट
+Voice ||| वॉइस
+Workflow ||| वर्कफ़्लो
+Examples ||| उदाहरण
+Sharma Properties ||| शर्मा प्रॉपर्टीज़
+WhatsApp Business ||| WhatsApp Business
+Hi, is a 2BHK available? Budget around 80 lakh. ||| नमस्ते, क्या 2BHK उपलब्ध है? बजट लगभग 80 लाख है।
+Yes, we have 3 options. Which area do you prefer? ||| जी हाँ, हमारे पास 3 विकल्प हैं। आप कौन-सा इलाका पसंद करेंगे?
+Andheri West ||| अंधेरी वेस्ट
+Site visit booked for Saturday, 11:00 AM. We will send a reminder. ||| साइट विज़िट शनिवार सुबह 11:00 बजे के लिए बुक हो गई। हम रिमाइंडर भेजेंगे।
+Confirmed ||| पुष्टि हो गई
+Site visit booked ||| साइट विज़िट बुक हुई
+Saturday, 11:00 AM ||| शनिवार, सुबह 11:00
+Clinic reception line ||| क्लिनिक रिसेप्शन लाइन
+Incoming call ||| आने वाली कॉल
+Caller ||| कॉल करने वाला
+AI receptionist ||| AI रिसेप्शनिस्ट
+I need an appointment for tomorrow. ||| मुझे कल का अपॉइंटमेंट चाहिए।
+I have 5:30 PM free. Shall I book it? ||| शाम 5:30 बजे का समय खाली है। क्या मैं बुक कर दूँ?
+Yes, please. ||| हाँ, कर दीजिए।
+Appointment booked ||| अपॉइंटमेंट बुक हुआ
+Tomorrow, 5:30 PM ||| कल, शाम 5:30
+Quotation request ||| कोटेशन अनुरोध
+Automation running ||| ऑटोमेशन चल रहा है
+Enquiry received ||| पूछताछ मिली
+Email from a new customer ||| नए ग्राहक का ईमेल
+AI sorts it ||| AI इसे छाँटता है
+Category: Quotation ||| श्रेणी: कोटेशन
+Saved to CRM ||| CRM में सेव
+Owner: Sales manager ||| ज़िम्मेदार: सेल्स मैनेजर
+Manager approves ||| मैनेजर मंज़ूर करता है
+Nothing is sent without a human ||| इंसान की मंज़ूरी के बिना कुछ नहीं भेजा जाता
+Ready for approval ||| मंज़ूरी के लिए तैयार
+Human stays in control ||| कंट्रोल इंसान के हाथ में
+In three easy steps ||| तीन आसान कदमों में
+Visit us ||| हमसे मिलें
+Aggarwal Towers, Patparganj, Delhi - 110092 ||| अग्रवाल टावर्स, पटपड़गंज, दिल्ली - 110092
+Mon - Sat: 10:00 AM - 6:00 PM ||| सोम - शनि: सुबह 10:00 से शाम 6:00 बजे
+Facebook ||| फ़ेसबुक
+Website ||| वेबसाइट
+Multilingual ||| बहुभाषी
+Hindi, English and more languages ||| हिंदी, अंग्रेज़ी और कई अन्य भाषाएँ
+Answers in many languages - Hindi, English and more ||| कई भाषाओं में जवाब - हिंदी, अंग्रेज़ी और अन्य
+Live demo ||| लाइव डेमो
+Behind the scenes ||| पर्दे के पीछे
+Ask a question and watch how the assistant finds the answer - live. ||| कोई सवाल पूछें और देखें कि असिस्टेंट जवाब कैसे ढूँढता है - लाइव।
+What a real deployment adds ||| असली डिप्लॉयमेंट में क्या जुड़ता है
+Learns from your PDFs, price lists and website ||| आपके PDF, मूल्य सूची और वेबसाइट से सीखता है
+Captures leads straight into your CRM ||| लीड सीधे आपके CRM में डालता है
+Works on WhatsApp and phone too ||| WhatsApp और फ़ोन पर भी काम करता है
+Hands over to your team with the full chat ||| पूरी बातचीत के साथ आपकी टीम को सौंपता है
+Shows which questions it could not answer ||| बताता है कि किन सवालों का जवाब नहीं दे सका
+Restart ||| दोबारा शुरू करें
+AI assistant · Online - demo ||| AI असिस्टेंट · ऑनलाइन - डेमो
+Meet the assistant for BrightPath Home Services, a fictional company. It answers only from a sample FAQ and says so when it does not know. ||| BrightPath Home Services के असिस्टेंट से मिलिए, यह एक काल्पनिक कंपनी है। यह केवल सैंपल FAQ से जवाब देता है और न पता हो तो साफ़ बता देता है।
+Hello! I'm the BrightPath assistant. I can help with services, opening hours, booking a visit, pricing policy, areas and warranty. What would you like to know? ||| नमस्ते! मैं BrightPath असिस्टेंट हूँ। मैं सेवाओं, खुलने के समय, विज़िट बुक करने, मूल्य नीति, इलाकों और वारंटी में मदद कर सकता हूँ। आप क्या जानना चाहेंगे?
+You're welcome! Anything else I can help you with? ||| आपका स्वागत है! क्या मैं और किसी बात में मदद कर सकता हूँ?
+Goodbye! If you want an assistant like this for your own business, tap "Get a Custom Quote" below. ||| अलविदा! अगर आप अपने बिज़नेस के लिए ऐसा असिस्टेंट चाहते हैं तो नीचे "कस्टम कोट पाएँ" दबाएँ।
+I'm a sample AI assistant for a fictional home-services company. I answer only from an approved FAQ, show the source, and hand over to a person when I'm not sure. ||| मैं एक काल्पनिक होम-सर्विस कंपनी का सैंपल AI असिस्टेंट हूँ। मैं केवल स्वीकृत FAQ से जवाब देता हूँ, स्रोत दिखाता हूँ, और पक्का न होने पर किसी व्यक्ति को सौंप देता हूँ।
+Get a Custom Quote ||| कस्टम कोट पाएँ
+Free consultation ||| मुफ़्त परामर्श
+Get in touch ||| संपर्क करें
+Tell us your idea ||| हमें अपना आइडिया बताएँ
+Tell us about your needs ||| हमें अपनी ज़रूरतें बताएँ
+Takes about a minute ||| करीब एक मिनट लगेगा
+Your details are private. No spam, ever. ||| आपकी जानकारी निजी रहती है। कभी स्पैम नहीं।
+What happens next ||| आगे क्या होता है
+You send this form ||| आप यह फ़ॉर्म भेजते हैं
+Takes about a minute. ||| करीब एक मिनट लगता है।
+We reply ||| हम जवाब देते हैं
+Within one business day. ||| एक कार्यदिवस के भीतर।
+Short friendly call ||| छोटी दोस्ताना कॉल
+30 minutes, no obligation. ||| 30 मिनट, कोई बाध्यता नहीं।
+You get a clear plan ||| आपको साफ़ योजना मिलती है
+Scope, timeline and cost. ||| स्कोप, समय-सीमा और लागत।
+No spam ||| कोई स्पैम नहीं
+Private & secure ||| निजी और सुरक्षित
+Find us ||| हमें यहाँ खोजें
+Visit our office ||| हमारे ऑफ़िस आएँ
+Get directions ||| रास्ता देखें
+More sectors ||| और क्षेत्र
+All solutions ||| सभी समाधान
+Close menu ||| मेनू बंद करें

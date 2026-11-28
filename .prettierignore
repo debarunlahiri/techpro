@@ -1,0 +1,5 @@
+# Templates mix HTML and PHP; the PHP formatter would mangle them
+app/views/
+# Translation data files
+app/lang/
+storage/
