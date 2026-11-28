@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/index.php": {
+      "runtime": "vercel-php@0.7.3",
+      "includeFiles": "{app,assets,index.php}/**"
+    }
+  },
+  "routes": [{ "src": "/(.*)", "dest": "/api/index.php" }]
+}

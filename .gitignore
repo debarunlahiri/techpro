@@ -100,3 +100,4 @@ build/
 .phpunit.result.cache
 .php-cs-fixer.cache
 coverage/
+techpro-cpanel.zip

@@ -13,6 +13,9 @@ On first request the database `storage/techpro.sqlite` is created and an admin u
 If `ADMIN_PASSWORD` is empty, a random password is written to `storage/initial-admin.txt` - delete it after first login.
 Admin: `/admin/login`.
 
+## Deploy
+See [DEPLOY.md](DEPLOY.md) for cPanel (full site) and Vercel (preview) instructions.
+
 ## Structure
 | Path | Purpose |
 |---|---|

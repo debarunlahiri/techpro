@@ -119,6 +119,24 @@ function translate_html(string $html): string
     return implode('', $parts);
 }
 
+
+/* ------------------------------------------------------------ hosting helpers */
+/** True on serverless hosts (Vercel) or when STATELESS=1: no persistent disk, no shared PHP sessions. */
+function stateless(): bool
+{
+    return getenv('VERCEL') !== false || env('STATELESS') === '1';
+}
+/** Writable folder for the SQLite file, logs and secrets. STORAGE_PATH overrides; serverless uses the temp dir. */
+function storage_dir(): string
+{
+    static $d = null;
+    if ($d === null) {
+        $d = env('STORAGE_PATH') ?: (stateless() ? sys_get_temp_dir() . '/techpro-storage' : ROOT . '/storage');
+        if (!is_dir($d)) @mkdir($d, 0775, true);
+    }
+    return $d;
+}
+
 /* ----------------------------------------------------------- url helpers */
 function is_https(): bool
 {
@@ -185,7 +203,7 @@ if (PHP_SAPI !== 'cli') {
 
 /* ----------------------------------------------------------- error handling */
 set_exception_handler(function (Throwable $t) {
-    @file_put_contents(ROOT . '/storage/error.log', date('c') . ' ' . $t . "\n", FILE_APPEND);
+    @file_put_contents(storage_dir() . '/error.log', date('c') . ' ' . $t . "\n", FILE_APPEND);
     while (ob_get_level() > 0) ob_end_clean(); // drop half-rendered page
     http_response_code(500);
     if (env('APP_DEBUG') === '1') {
@@ -202,7 +220,7 @@ function app_secret(): string
     if ($s === null) {
         $s = env('APP_SECRET');
         if (!$s) {
-            $f = ROOT . '/storage/.secret';
+            $f = storage_dir() . '/.secret';
             if (!is_file($f)) file_put_contents($f, bin2hex(random_bytes(32)));
             $s = trim((string)file_get_contents($f));
         }
@@ -211,6 +229,18 @@ function app_secret(): string
 }
 function csrf_token(): string
 {
+    if (stateless()) {
+        // No shared sessions across serverless instances: bind the token to a cookie id instead.
+        $id = (string)($_COOKIE['tp_csrf'] ?? '');
+        if (!preg_match('/^[a-f0-9]{32}$/', $id)) {
+            $id = bin2hex(random_bytes(16));
+            $_COOKIE['tp_csrf'] = $id;
+            if (!headers_sent()) {
+                setcookie('tp_csrf', $id, ['expires' => 0, 'path' => base_path() ?: '/', 'httponly' => true, 'samesite' => 'Lax', 'secure' => is_https()]);
+            }
+        }
+        return hash_hmac('sha256', $id, app_secret());
+    }
     return $_SESSION['csrf'] ??= bin2hex(random_bytes(24));
 }
 function csrf_field(): string
@@ -253,7 +283,7 @@ function db(): PDO
 {
     static $pdo = null;
     if ($pdo) return $pdo;
-    $pdo = new PDO('sqlite:' . ROOT . '/storage/techpro.sqlite', null, null, [
+    $pdo = new PDO('sqlite:' . storage_dir() . '/techpro.sqlite', null, null, [
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
     ]);
@@ -315,8 +345,8 @@ function seed(PDO $pdo): void
         $pass = env('ADMIN_PASSWORD');
         if (!$pass) {
             $pass = bin2hex(random_bytes(9));
-            @file_put_contents(ROOT . '/storage/initial-admin.txt', "email: $email\npassword: $pass\n(delete this file after first login)\n");
-            @chmod(ROOT . '/storage/initial-admin.txt', 0600);
+            @file_put_contents(storage_dir() . '/initial-admin.txt', "email: $email\npassword: $pass\n(delete this file after first login)\n");
+            @chmod(storage_dir() . '/initial-admin.txt', 0600);
         }
         $pdo->prepare('INSERT INTO users(name,email,password_hash,role) VALUES(?,?,?,?)')
             ->execute(['Administrator', strtolower($email), password_hash($pass, PASSWORD_DEFAULT), 'admin']);
@@ -425,7 +455,7 @@ function flash(?string $msg = null, string $type = 'ok'): ?array
 function send_mail(string $to, string $subject, string $body): void
 {
     $line = date('c') . " TO:$to SUBJECT:" . str_replace(["\r", "\n"], ' ', $subject) . "\n$body\n----\n";
-    @file_put_contents(ROOT . '/storage/mail.log', $line, FILE_APPEND);
+    @file_put_contents(storage_dir() . '/mail.log', $line, FILE_APPEND);
     if (env('MAIL_DRIVER', 'log') === 'mail') {
         $from = env('MAIL_FROM', 'no-reply@localhost');
         @mail($to, str_replace(["\r", "\n"], ' ', $subject), $body, "From: $from\r\nContent-Type: text/plain; charset=utf-8");
